@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تاريخ مصر في عصر البطالمة — منصة المذاكرة التفاعلية | الفرقة الثالثة</title>
+<meta name="description" content="منصة مذاكرة تفاعلية شاملة لمادة تاريخ مصر في عصر البطالمة — جامعة حلوان، كلية الآداب، قسم التاريخ، الفرقة الثالثة. شرح تفصيلي وأسئلة صح وخطأ واختياري فقط.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312263A'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23D4AF37' stroke-width='2.5'/%3E%3Cpath d='M32 14 L25 48 L39 48 Z' fill='%23D4AF37'/%3E%3Ccircle cx='32' cy='16' r='4' fill='%23FFF3C4'/%3E%3Crect x='21' y='47' width='22' height='5' rx='2' fill='%23D4AF37'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F7F3E9;
+    --bg-pattern: rgba(197, 155, 39, 0.045);
+    --surface: #FFFFFF;
+    --surface-soft: #FBF9F3;
+    --surface-alt: #EFE9D9;
+    --navy: #12263A;
+    --navy-2: #1C3854;
+    --gold: #B88B1B;
+    --gold-bright: #D4AF37;
+    --gold-soft: #FDF6E2;
+    --teal: #1B6B68;
+    --teal-soft: #E6F4F3;
+    --text: #1F2933;
+    --text-muted: #52606D;
+    --border: #E2D9C5;
+    --ok: #197A4B;
+    --ok-bg: #E8F7EE;
+    --ok-border: #8CD3AE;
+    --err: #B83232;
+    --err-bg: #FCEAEA;
+    --err-border: #E5A0A0;
+    --warn: #946200;
+    --warn-bg: #FFF7E0;
+    --warn-border: #E6C66A;
+    --info-bg: #EAF2FA;
+    --info-border: #9BC0E2;
+    --shadow: 0 8px 28px rgba(18, 38, 58, 0.08);
+    --shadow-sm: 0 2px 10px rgba(18, 38, 58, 0.05);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --sidebar-w: 310px;
+    --topbar-h: 68px;
+  }
+  [data-theme="dark"] {
+    --bg: #0B1520;
+    --bg-pattern: rgba(212, 175, 55, 0.035);
+    --surface: #122232;
+    --surface-soft: #16293C;
+    --surface-alt: #1C334A;
+    --navy: #E8C968;
+    --navy-2: #F3DF98;
+    --gold: #D4AF37;
+    --gold-bright: #E6C65A;
+    --gold-soft: rgba(212, 175, 55, 0.13);
+    --teal: #49B8B2;
+    --teal-soft: rgba(73, 184, 178, 0.13);
+    --text: #EDF2F7;
+    --text-muted: #A9BACB;
+    --border: #253D55;
+    --ok: #5BD493;
+    --ok-bg: rgba(25, 122, 75, 0.22);
+    --ok-border: #2F8D5D;
+    --err: #F08080;
+    --err-bg: rgba(184, 50, 50, 0.22);
+    --err-border: #A84444;
+    --warn: #F0C65A;
+    --warn-bg: rgba(148, 98, 0, 0.22);
+    --warn-border: #9E771E;
+    --info-bg: rgba(45, 108, 175, 0.18);
+    --info-border: #3B79BA;
+    --shadow: 0 12px 34px rgba(0, 0, 0, 0.38);
+    --shadow-sm: 0 3px 12px rgba(0, 0, 0, 0.25);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+    background-color: var(--bg);
+    background-image:
+      radial-gradient(var(--bg-pattern) 1.2px, transparent 1.2px),
+      linear-gradient(180deg, rgba(212,175,55,0.03) 0%, transparent 240px);
+    background-size: 22px 22px, 100% 100%;
+    color: var(--text);
+    line-height: 1.85;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Topbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    height: var(--topbar-h);
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 18px;
+  }
+  .topbar::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    right: 0;
+    left: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold-bright), var(--teal), transparent);
+    opacity: 0.65;
+  }
+  .progress-track {
+    position: absolute;
+    bottom: -2px;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold-bright), var(--teal));
+    transition: width 0.35s ease;
+    z-index: 2;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    min-width: 0;
+  }
+  .brand-logo {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 2px 6px rgba(18,38,58,0.18));
+  }
+  .brand-text {
+    min-width: 0;
+  }
+  .brand-title {
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .brand-sub {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .topbar-spacer { flex: 1; }
+  .stat-pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--gold-soft);
+    border: 1px solid var(--border);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 5px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .stat-pill.teal {
+    background: var(--teal-soft);
+    color: var(--teal);
+  }
+  .jump-select {
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    color: var(--text);
+    max-width: 210px;
+    cursor: pointer;
+  }
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+    flex-shrink: 0;
+  }
+  .icon-btn:hover {
+    border-color: var(--gold-bright);
+    transform: translateY(-1px);
+  }
+  .menu-toggle { display: none; }
+
+  /* Layout */
+  .layout {
+    display: flex;
+    max-width: 1460px;
+    margin: 0 auto;
+    min-height: calc(100vh - var(--topbar-h));
+  }
+
+  /* Sidebar */
+  .sidebar {
+    width: var(--sidebar-w);
+    flex-shrink: 0;
+    background: var(--surface);
+    border-left: 1px solid var(--border);
+    padding: 16px 12px 28px;
+    position: sticky;
+    top: var(--topbar-h);
+    height: calc(100vh - var(--topbar-h));
+    overflow-y: auto;
+    transition: transform 0.28s ease;
+  }
+  .sidebar::-webkit-scrollbar { width: 6px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
+  .search-box {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .search-box input {
+    width: 100%;
+    padding: 9px 36px 9px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.85rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .search-box input:focus { border-color: var(--gold-bright); }
+  .search-box .s-icon {
+    position: absolute;
+    right: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    pointer-events: none;
+  }
+  .nav-group-label {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--gold);
+    padding: 10px 10px 4px;
+    letter-spacing: 0.01em;
+    border-top: 1px dashed var(--border);
+    margin-top: 6px;
+  }
+  .nav-group-label:first-of-type { border-top: none; margin-top: 0; }
+  .nav-item {
+    width: 100%;
+    text-align: right;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    padding: 8px 10px;
+    margin-bottom: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.83rem;
+    font-weight: 600;
+    line-height: 1.45;
+    transition: all 0.18s ease;
+  }
+  .nav-item:hover { background: var(--surface-soft); border-color: var(--border); }
+  .nav-item.active {
+    background: var(--gold-soft);
+    border-color: var(--gold-bright);
+    color: var(--navy);
+    font-weight: 700;
+  }
+  .nav-num {
+    min-width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: var(--surface-alt);
+    color: var(--navy);
+    font-size: 0.74rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .nav-item.active .nav-num {
+    background: var(--gold-bright);
+    color: #12263A;
+  }
+  .nav-item.done .nav-num {
+    background: var(--ok);
+    color: #FFFFFF;
+  }
+  .nav-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .nav-score-badge {
+    color: var(--ok);
+    font-weight: 800;
+  }
+
+  /* Main content */
+  .main {
+    flex: 1;
+    min-width: 0;
+    padding: 24px 28px 60px;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #102437 0%, #193A52 55%, #164B4A 100%);
+    color: #FBF8F1;
+    border-radius: 22px;
+    padding: 36px 34px;
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 12% 18%, rgba(212,175,55,0.22), transparent 36%),
+      radial-gradient(circle at 88% 85%, rgba(73,184,178,0.18), transparent 40%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    flex-wrap: wrap;
+  }
+  .hero-emblem {
+    width: 112px;
+    height: 112px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 8px 22px rgba(0,0,0,0.35));
+  }
+  .hero-copy { flex: 1; min-width: 260px; }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    background: rgba(212,175,55,0.18);
+    border: 1px solid rgba(212,175,55,0.45);
+    color: #F4DA81;
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .hero h1 {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+  }
+  .hero p {
+    color: rgba(251, 248, 241, 0.9);
+    font-size: 0.98rem;
+    max-width: 720px;
+    margin-bottom: 20px;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn {
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+    text-decoration: none;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-gold {
+    background: linear-gradient(135deg, #D4AF37, #B88B1B);
+    color: #102437;
+    box-shadow: 0 4px 14px rgba(212,175,55,0.35);
+  }
+  .btn-outline-light {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.32);
+    color: #FFFFFF;
+  }
+  .btn-outline-light:hover { background: rgba(255,255,255,0.16); }
+  .btn-primary {
+    background: var(--navy);
+    color: #FFFFFF;
+  }
+  [data-theme="dark"] .btn-primary {
+    background: var(--gold-bright);
+    color: #102437;
+  }
+  .btn-teal {
+    background: var(--teal);
+    color: #FFFFFF;
+  }
+  .btn-ghost {
+    background: var(--surface-soft);
+    border-color: var(--border);
+    color: var(--text);
+  }
+  .btn-ghost:hover { border-color: var(--gold-bright); color: var(--navy); }
+  .btn-sm { font-size: 0.8rem; padding: 6px 13px; border-radius: 9px; }
+
+  /* Stats grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+  }
+  .kpi-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--gold-bright);
+  }
+  .kpi-card.teal::before { background: var(--teal); }
+  .kpi-card.ok::before { background: var(--ok); }
+  .kpi-val {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.2;
+  }
+  .kpi-lbl {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-top: 3px;
+  }
+
+  /* Unit Cards on Home */
+  .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 26px 0 14px;
+    flex-wrap: wrap;
+  }
+  .section-heading h2 {
+    font-size: 1.22rem;
+    font-weight: 800;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .units-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 16px;
+  }
+  .unit-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
+  .unit-card:hover {
+    border-color: var(--gold-bright);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+  }
+  .unit-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    color: var(--gold);
+    border: 1px solid rgba(184,139,27,0.25);
+  }
+  .badge.teal { background: var(--teal-soft); color: var(--teal); border-color: rgba(27,107,104,0.25); }
+  .badge.ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok-border); }
+  .badge.err { background: var(--err-bg); color: var(--err); border-color: var(--err-border); }
+  .unit-card h3 {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.45;
+  }
+  .unit-card p {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    flex: 1;
+  }
+  .unit-card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--border);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  /* Reading View */
+  .article-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 30px 32px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 24px;
+  }
+  .article-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .article-title {
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.35;
+    margin-bottom: 8px;
+  }
+  .article-summary {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--gold-soft);
+    margin-bottom: 16px;
+  }
+  .skip-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+  .article-body h3.content-h {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--navy);
+    margin: 24px 0 10px;
+    padding-right: 12px;
+    border-right: 4px solid var(--gold-bright);
+    line-height: 1.4;
+  }
+  .article-body p {
+    font-size: 0.98rem;
+    margin-bottom: 12px;
+    text-align: justify;
+  }
+  .article-body ul, .article-body ol {
+    margin: 8px 22px 16px 0;
+    font-size: 0.96rem;
+  }
+  .article-body li { margin-bottom: 8px; line-height: 1.8; }
+  .article-body strong { color: var(--navy); }
+  .callout {
+    border-radius: 14px;
+    padding: 15px 18px;
+    margin: 16px 0;
+    border: 1px solid var(--border);
+    border-right-width: 5px;
+    font-size: 0.93rem;
+  }
+  .callout-title { font-weight: 800; margin-bottom: 4px; color: var(--navy); }
+  .callout.gold { background: var(--gold-soft); border-right-color: var(--gold-bright); }
+  .callout.warn { background: var(--warn-bg); border-color: var(--warn-border); border-right-color: var(--warn); }
+  .callout.warn .callout-title { color: var(--warn); }
+  .callout.info { background: var(--info-bg); border-color: var(--info-border); border-right-color: #2B6CB0; }
+  .quote-block {
+    font-family: 'Amiri', 'Cairo', Georgia, serif;
+    font-size: 1.12rem;
+    line-height: 2;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-right: 5px solid var(--teal);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin: 16px 0;
+    color: var(--text);
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 18px 0;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+  }
+  .table-caption {
+    background: var(--surface-alt);
+    font-weight: 800;
+    font-size: 0.88rem;
+    color: var(--navy);
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.89rem;
+    min-width: 520px;
+  }
+  th {
+    background: #12263A;
+    color: #FBF8F1;
+    font-weight: 700;
+    text-align: right;
+    padding: 10px 13px;
+    border-bottom: 2px solid var(--gold-bright);
+  }
+  td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    line-height: 1.65;
+  }
+  tbody tr:nth-child(even) { background: var(--surface-soft); }
+  tbody tr:hover { background: var(--gold-soft); }
+
+  /* Quiz Section */
+  .quiz-panel {
+    background: var(--surface);
+    border: 2px solid var(--gold-bright);
+    border-radius: 20px;
+    padding: 26px 28px;
+    box-shadow: var(--shadow);
+    margin-bottom: 24px;
+  }
+  .quiz-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .quiz-header h2 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .quiz-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  .seg-group {
+    display: inline-flex;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 3px;
+    gap: 3px;
+    flex-wrap: wrap;
+  }
+  .seg-btn {
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 7px;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .seg-btn.active {
+    background: var(--surface);
+    color: var(--navy);
+    box-shadow: var(--shadow-sm);
+  }
+  .q-card {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    transition: border-color 0.2s;
+  }
+  .q-card.correct { border-color: var(--ok-border); background: var(--ok-bg); }
+  .q-card.wrong { border-color: var(--err-border); background: var(--err-bg); }
+  .q-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .q-text {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.7;
+    margin-bottom: 14px;
+  }
+  .options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 9px;
+  }
+  .options-grid.tf-grid { grid-template-columns: 1fr 1fr; }
+  .opt-btn {
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-align: right;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.16s ease;
+    line-height: 1.45;
+  }
+  .opt-btn:hover:not(:disabled) {
+    border-color: var(--gold-bright);
+    background: var(--gold-soft);
+  }
+  .opt-btn.selected {
+    border-color: var(--navy);
+    background: var(--info-bg);
+    color: var(--navy);
+  }
+  .opt-btn.is-correct {
+    border-color: var(--ok);
+    background: var(--ok-bg);
+    color: var(--ok);
+  }
+  .opt-btn.is-wrong {
+    border-color: var(--err);
+    background: var(--err-bg);
+    color: var(--err);
+  }
+  .opt-btn:disabled { cursor: default; opacity: 0.94; }
+  .opt-key {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    background: var(--surface-alt);
+    color: var(--navy);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.78rem;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+  .opt-btn.selected .opt-key { background: var(--navy); color: #FFF; }
+  [data-theme="dark"] .opt-btn.selected .opt-key { background: var(--gold-bright); color: #102437; }
+  .opt-btn.is-correct .opt-key { background: var(--ok); color: #FFF; }
+  .opt-btn.is-wrong .opt-key { background: var(--err); color: #FFF; }
+
+  .q-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .q-exp {
+    margin-top: 12px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-size: 0.89rem;
+    line-height: 1.7;
+  }
+  .q-exp strong.verdict-ok { color: var(--ok); }
+  .q-exp strong.verdict-err { color: var(--err); }
+  .quiz-batch-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 18px;
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-bright);
+    border-radius: 14px;
+    margin-top: 14px;
+  }
+  .result-banner {
+    background: linear-gradient(135deg, #102437, #1B4E4C);
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .result-score {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #F4DA81;
+  }
+
+  /* Footer nav between units */
+  .unit-footer-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+  }
+
+  /* Timeline */
+  .timeline {
+    position: relative;
+    padding-right: 32px;
+    margin: 20px 0;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    right: 11px;
+    top: 6px;
+    bottom: 6px;
+    width: 3px;
+    background: linear-gradient(180deg, var(--gold-bright), var(--teal));
+    border-radius: 99px;
+  }
+  .tl-item {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .tl-item::before {
+    content: "";
+    position: absolute;
+    right: -28px;
+    top: 19px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--gold-bright);
+    border: 3px solid var(--bg);
+    box-shadow: 0 0 0 2px var(--navy);
+  }
+  .tl-year {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #102437;
+    background: var(--gold-bright);
+    padding: 2px 10px;
+    border-radius: 999px;
+    margin-left: 8px;
+  }
+  .tl-item h4 {
+    display: inline;
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .tl-item p { font-size: 0.9rem; color: var(--text-muted); margin-top: 6px; }
+
+  /* Search results */
+  .search-hit {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: border-color 0.18s;
+  }
+  .search-hit:hover { border-color: var(--gold-bright); }
+
+  /* Timer pill */
+  .timer-pill {
+    background: var(--err-bg);
+    border: 1px solid var(--err-border);
+    color: var(--err);
+    font-weight: 800;
+    font-size: 0.9rem;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Footer */
+  .site-footer {
+    background: #102437;
+    color: #E7E2D5;
+    border-top: 3px solid var(--gold-bright);
+    padding: 26px 22px;
+    margin-top: 40px;
+    text-align: center;
+  }
+  .footer-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .footer-note {
+    font-size: 0.82rem;
+    color: rgba(231, 226, 213, 0.78);
+  }
+  .footer-credit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #F4DA81;
+  }
+  .ig-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 15px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(212,175,55,0.2), rgba(225,48,108,0.25));
+    border: 1px solid rgba(244,218,129,0.45);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 700;
+    transition: all 0.2s;
+  }
+  .ig-link:hover {
+    background: linear-gradient(135deg, #D4AF37, #C13584);
+    transform: translateY(-1px);
+  }
+
+  /* Backdrop for mobile sidebar */
+  .sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 48;
+  }
+  .sidebar-backdrop.open { display: block; }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .menu-toggle { display: inline-flex; }
+    .jump-select { display: none; }
+    .sidebar {
+      position: fixed;
+      right: 0;
+      top: var(--topbar-h);
+      z-index: 55;
+      transform: translateX(100%);
+      box-shadow: -8px 0 30px rgba(0,0,0,0.25);
+    }
+    .sidebar.open { transform: translateX(0); }
+    .main { padding: 18px 14px 48px; }
+    .article-card, .quiz-panel { padding: 20px 16px; }
+    .hero { padding: 24px 18px; }
+    .hero-emblem { width: 82px; height: 82px; }
+    .stat-pill.hide-sm { display: none; }
+    .options-grid.tf-grid { grid-template-columns: 1fr; }
+  }
+  @media print {
+    .topbar, .sidebar, .skip-bar, .quiz-controls, .site-footer { display: none !important; }
+    .main { padding: 0; }
+    .article-card { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn menu-toggle" id="menuToggle" title="القائمة" aria-label="فتح القائمة">☰</button>
+  <a class="brand" id="brandHome" href="#home" aria-label="الصفحة الرئيسية">
+    <svg class="brand-logo" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شعار الحضارة البطلمية">
+      <defs>
+        <linearGradient id="gBg" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#12263A"/>
+          <stop offset="100%" stop-color="#1B4E4C"/>
+        </linearGradient>
+        <linearGradient id="gGold" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#F7E199"/>
+          <stop offset="55%" stop-color="#D4AF37"/>
+          <stop offset="100%" stop-color="#9A7214"/>
+        </linearGradient>
+      </defs>
+      <rect width="80" height="80" rx="18" fill="url(#gBg)"/>
+      <circle cx="40" cy="40" r="32" fill="none" stroke="url(#gGold)" stroke-width="2" stroke-dasharray="3 2"/>
+      <circle cx="40" cy="40" r="28" fill="none" stroke="url(#gGold)" stroke-width="1"/>
+      <!-- Beacon rays -->
+      <path d="M40 16 L18 10 M40 16 L62 10 M40 16 L14 22 M40 16 L66 22" stroke="#F7E199" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+      <!-- Lighthouse of Alexandria tower -->
+      <path d="M35 20 L45 20 L48 54 L32 54 Z" fill="url(#gGold)"/>
+      <rect x="36" y="13" width="8" height="7" rx="2" fill="#FFF3C4"/>
+      <path d="M34 20 L40 11 L46 20 Z" fill="url(#gGold)"/>
+      <!-- Column grooves / Pharaonic lotus base -->
+      <line x1="38" y1="24" x2="37" y2="52" stroke="#12263A" stroke-width="1.4" opacity="0.65"/>
+      <line x1="42" y1="24" x2="43" y2="52" stroke="#12263A" stroke-width="1.4" opacity="0.65"/>
+      <path d="M22 57 Q31 46 40 56 Q49 46 58 57 Q49 63 40 60 Q31 63 22 57 Z" fill="url(#gGold)" opacity="0.95"/>
+      <rect x="26" y="60" width="28" height="3.5" rx="1.5" fill="url(#gGold)"/>
+      <!-- Subtle Ankh ring inside beacon -->
+      <circle cx="40" cy="31" r="2.2" fill="#12263A"/>
+    </svg>
+    <div class="brand-text">
+      <div class="brand-title">تاريخ مصر في عصر البطالمة</div>
+      <div class="brand-sub">جامعة حلوان — كلية الآداب — الفرقة الثالثة</div>
+    </div>
+  </a>
+  <div class="topbar-spacer"></div>
+  <select class="jump-select" id="jumpSelect" aria-label="انتقل بسرعة إلى أي جزئية">
+    <option value="">انتقل لأي جزئية...</option>
+  </select>
+  <div class="stat-pill hide-sm" id="pillProgress">٠٪ إنجاز</div>
+  <div class="stat-pill teal" id="pillScore">٠ / ٠ صح</div>
+  <button class="icon-btn" id="themeBtn" title="تبديل الوضع الليلي/النهاري" aria-label="تبديل المظهر">🌙</button>
+  <div class="progress-track" id="topProgress" style="width:0%"></div>
+</header>
+
+<div class="sidebar-backdrop" id="backdrop"></div>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="فهرس الوحدات">
+    <div class="search-box">
+      <span class="s-icon">🔍</span>
+      <input type="text" id="globalSearch" placeholder="ابحث عن اسم أو تاريخ أو سؤال...">
+    </div>
+    <nav id="sidebarNav"></nav>
+  </aside>
+
+  <main class="main" id="mainArea" tabindex="-1"></main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-note">منصة تعليمية مجانية لطلاب الفرقة الثالثة — قسم التاريخ — كلية الآداب، جامعة حلوان • المقرر هنا: الفصل الأول كاملاً، والفصل الثالث حتى ص ١٣٨.</div>
+    <div class="footer-credit">
+      <span>By One More Hero</span>
+      <a class="ig-link" href="https://www.instagram.com/onemorehero/" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        @onemorehero
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const APP_DATA = {"units": [{"id": "u1", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠١", "title": "التعريف بالعصر الهللينستي وحملة الإسكندر الأكبر على الشرق", "pages": "ص ٧ – ١٢", "readTime": "٧ دقائق", "summary": "مفهوم العصر الهللينستي (٣٣٢–٣٠ ق.م)، جذور العلاقات المصرية اليونانية، النقاط الثماني للظروف الدولية، ودوافع الإسكندر الاقتصادية والعسكرية.", "blocks": [{"type": "heading", "text": "أولاً: التعريف بالعصر الهللينستي"}, {"type": "paragraph", "text": "المقصود بالعصر الهللينستي هو فترة قدوم الإسكندر المقدوني للمنطقة وحكم خلفائه من بعده لها، والتي امتدت قرابة ثلاثة قرون من الزمان منذ عام ٣٣٢ ق.م وحتى عام ٣٠ ق.م. وقد عانت فيها المنطقة كل أصناف الاحتكار الغربي والاستغلال لحساب أقلية/فئة حاكمة مهيمنة على مقدرات المنطقة كلها وهم المقدونيون، وهم أنفسهم الذين نعرفهم في مصادرنا ومراجعنا التاريخية باسم:"}, {"type": "list", "items": ["<strong>البطالمة في مصر:</strong> أسسوا مملكتهم على أرض مصر واستقلوا بها عقب وفاة الإسكندر الأكبر (٣٢٣ ق.م) وتحديداً إعلان الملكية عام ٣٠٥/٣٠٤ ق.م وحتى سقوطها بيد روما عام ٣٠ ق.م.", "<strong>السيليوكيون في سوريا وشمال العراق وكل بلاد الشام:</strong> شكّلوا القوة المنافسة للبطالمة طوال العصر الهللينستي."]}, {"type": "heading", "text": "ثانياً: حملة الإسكندر الأكبر على الشرق (أسبابها ونتائجها)"}, {"type": "paragraph", "text": "تشير د. شروق السيد إلى أنه من الصعب فهم البواعث الحقيقية والنوايا الأصلية التي جعلت والد الإسكندر فيليب الثاني المقدوني يعلن ما سُمّي بـ «الحرب المقدسة» ضد الفرس — وهي الحرب التي نفذها ابنه الإسكندر من بعده وحقق من ورائها مكاسب طائلة له شخصياً ولوطنه مقدونيا ولرفاقه ومرافقيه من الضباط والجنود الذين صاحبوه بالآلاف في حملته على الشرق القديم."}, {"type": "callout", "variant": "gold", "title": "العلاقات المصرية اليونانية قبل الإسكندر", "text": "امتدت العلاقات المصرية اليونانية القديمة منذ منتصف الألف الثالثة ق.م وحتى منتصف القرن السادس ق.م، وتُعد أبرز وأطول علاقة بين شعبين ليسا متجاورين بل يفصل بينهما أكبر مانع مائي في العالم وهو البحر المتوسط. وقد تطورت ونمت وتشابكت مصالح الشعبين بمباركة الفرعون المصري <strong>أبسماتيك الأول</strong> مؤسس <strong>الأسرة السادسة والعشرين عام ٦٦٤ ق.م</strong> ومن جاءوا بعده حتى أواخر تلك الأسرة عام <strong>٥٢٥ ق.م</strong>. وتعاظمت الضرورات السياسية التي تربط مصالح البلدين خاصة بعد دخول مصر في حظيرة الاحتلال الفارسي منذ عام ٥٢٥ ق.م."}, {"type": "heading", "text": "ثالثاً: مظاهر الظروف العالمية في شرق المتوسط (القرن ٦ ومطلع القرن ٥ ق.م)"}, {"type": "list", "ordered": true, "items": ["<strong>أولاً:</strong> زيادة أطماع الفرس وتوسعهم في آسيا الصغرى واحتلالهم للمدن اليونانية المستقلة.", "<strong>ثانياً:</strong> قيام الفرس بمحاولات لتأديب اليونانيين داخل حدودهم، فوقعت حربان في عامي <strong>٤٩٠ ق.م و٤٨٠ ق.م</strong> كان الفرس فيهما هم المعتدون، وكان جزاؤهم الهزيمة على أيدي اليونانيين.", "<strong>ثالثاً:</strong> مساعدة اليونانيين لثورات المصريين ضد الاحتلال الفارسي في عامي <strong>٤٨٥ ق.م و٤٦٥ ق.م</strong>.", "<strong>رابعاً:</strong> اعتبار كل من المصريين واليونانيين للفرس عدواً مشتركاً يتعين التعاون والتنسيق بينهما لهزيمته بكل الطرق وفي كل حين.", "<strong>خامساً:</strong> كون مصر أكبر مركز غلال في ذلك العصر لإنتاج <strong>القمح</strong>، وهي أهم سلعة كان اليونانيون في أشد الحاجة إليها لقلة إنتاجهم منها؛ إذ كان إنتاج أثينا لا يمثل سوى <strong>عُشر (١٠٪)</strong> احتياجاتها السنوية فقط، مما جعل استيراد القمح المصري أمراً حيوياً لها.", "<strong>سادساً:</strong> زيادة حاجة مصر إلى مساعدة الجنود المرتزقة اليونانيين وكذلك حاجتهم إلى الفضة التي كانت متوافرة بكثرة لديهم، فكان يتم التبادل السلعي بينهما كما حدث في <strong>أزمة أثينا عام ٤٤٦ ق.م</strong>.", "<strong>سابعاً:</strong> اعتبار القمح المصري سلعة استراتيجية أثناء <strong>الحروب البلوبونيزية (٤٢٧ – ٤٠٤ ق.م)</strong> بين أثينا وأسبرطة، ومحاولة كل منهما منع وصول ذلك القمح إلى الأخرى.", "<strong>ثامناً:</strong> زيادة حاجة العالم اليوناني إلى <strong>أوراق البردي المصري</strong> للكتابة كأحد أدوات نهضته الثقافية في العصر الكلاسيكي."]}, {"type": "callout", "variant": "info", "title": "تحليل: لماذا لم يطارد الإسكندر ملك الفرس بعد إسوس (٣٣٣ ق.م)؟", "text": "أدرك اليونانيون الأهمية الاقتصادية لمصر (القمح وورق البردي)، فوضعوها في حساباتهم الاستعمارية كأول هدف لهم بمجرد أن سنحت الفرصة الدولية. وعندما جاء الإسكندر الأكبر المقدوني التقت مصلحته (الجاه والمجد الشخصي) بمصلحة اليونانيين (الثراء والغنى بأي شكل)، كما فكّر في العامل الاقتصادي لتأمين ظهره عسكرياً وضمان التموين. ولذلك نراه <strong>لا يواصل سيره وراء الملك الفارسي الهارب بعد معركة إسوس عام ٣٣٣ ق.م</strong>، بل يحرص على الاستيلاء على <strong>مصر والسواحل الفينيقية (صيدا وصور)</strong>، مما يؤكد أنه جاء ليس لمجرد الانتقام من الفرس، بل للاحتلال والسيطرة طمعاً في خيرات المنطقة وثرائها."}, {"type": "table", "caption": "أبرز محطات الإسكندر الأكبر العسكرية المذكورة في المقرر والامتحانات", "headers": ["الحدث / المعركة", "التاريخ", "الدلالة التاريخية"], "rows": [["عبور مضيق الدردنيل وزيارة طروادة ومعركة نهر جرانيكوس والاستيلاء على سارديس وميليتوس", "٣٣٤ ق.م", "أول مواجهة كبرى مع الجيوش الفارسية في آسيا الصغرى وحصار ميليتوس"], ["معركة إسوس", "٣٣٣ ق.م", "هزيمة الفرس واتجاه الإسكندر بعدها جنوباً نحو فينيقيا (صور وصيدا) ومصر"], ["فتح مصر وتأسيس الإسكندرية وزيارة واحة سيوة", "٣٣٢ ق.م", "بداية العصر الهللينستي في مصر وتأمين مخزن الغلال الاستراتيجي"], ["معركة جوجاميلا", "٣٣١ ق.م", "الانتصار الحاسم على الإمبراطور الفارسي دارا الثالث"], ["عودة الإسكندر من شرق آسيا (الهند) وتقسيم قواته", "٣٢٥ ق.م", "عاد الإسكندر براً وعاد أسطوله بحراً بقيادة نيارخوس"], ["وفاة الإسكندر الأكبر", "٣٢٣ ق.م", "انفجار صراعات القادة والورثة (الديادوخ) وانقسام الإمبراطورية"]]}], "quiz": [{"id": "u1_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٣٠)", "q": "استمر العصر الهيلليني (الهللينستي) في منطقة الشرق القديم ما يقرب من ثلاثة قرون من الزمان.", "answer": true, "exp": "صحيح. امتد العصر الهللينستي منذ قدوم الإسكندر الأكبر عام ٣٣٢ ق.م حتى سقوط دولة البطالمة ودخول الرومان مصر عام ٣٠ ق.م (نحو ٣٠٢ عاماً)."}, {"id": "u1_q2", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٢٣)", "q": "تخلصت مصر من الاحتلال الآشوري على يد الملك المصري ذي الأصل الليبي أبسماتيك الأول مؤسس الأسرة ٢٩.", "answer": false, "exp": "خطأ. أبسماتيك الأول كان مؤسس الأسرة السادسة والعشرين (٢٦) عام ٦٦٤ ق.م وليس الأسرة ٢٩."}, {"id": "u1_q3", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٢٦)", "q": "من أسباب حملة الإسكندر على الشرق قيام الثورات المصرية ضد المحتل الفارسي ومساعدة اليونانيين لها عام ١٩٠ ق.م.", "answer": false, "exp": "خطأ. ساعد اليونانيون ثورات المصريين ضد الاحتلال الفارسي في عامي ٤٨٥ ق.م و٤٦٥ ق.م، وليس عام ١٩٠ ق.م (الذي كان بعد وفاة الإسكندر بأكثر من قرن!)."}, {"id": "u1_q4", "type": "tf", "source": "امتحان ديسمبر ٢٠١٤ (مُحوّل من صحّح العبارة)", "q": "جاء البطالمة بالآلاف تجاراً ومرتزقة إلى مصر بأمر من الفرعون أبسماتيك الأول مؤسس الأسرة السابعة والعشرين عام ٦٤٦ ق.م.", "answer": false, "exp": "خطأ من ٣ نواحٍ: (١) الذين جاءوا هم الإغريق/اليونانيون وليس البطالمة، (٢) الأسرة السادسة والعشرون (٢٦) وليست ٢٧، (٣) العام ٦٦٤ ق.م وليس ٦٤٦ ق.م."}, {"id": "u1_q5", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٦٠)", "q": "بنى الملك أبسماتيك الأول للمرتزقة الإغريق معسكراً عند ........... على حدود مصر الشرقية.", "options": ["الفرما", "تل بسطا", "تل دفنة", "ناوكراتيس"], "answer": 2, "exp": "تل دفنة (دفني - Daphnae) هو المعسكر الشهير الذي بناه أبسماتيك الأول للمرتزقة الإغريق على الحدود الشرقية، بينما كانت ناوكراتيس مدينة تجارية في غرب الدلتا."}, {"id": "u1_q6", "type": "mcq", "source": "أسئلة المقرر (ص ١٠)", "q": "كم كان يمثل إنتاج أثينا من القمح بالنسبة لاحتياجاتها السنوية مما جعل قمح مصر سلعة حيوية لها؟", "options": ["النصف (٥٠٪)", "الربع (٢٥٪)", "الثلث (٣٣٪)", "العُشر (١٠٪)"], "answer": 3, "exp": "ذكرت د. شروق السيد (ص ١٠) أن إنتاج أثينا لم يكن يمثل سوى عُشر احتياجاتها السنوية فقط."}, {"id": "u1_q7", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥٤)", "q": "حاصر الإسكندر الأكبر مدينة ميليتوس واستولى عليها في العام نفسه:", "options": ["٣٣٤ ق.م", "٣٣٣ ق.م", "٣٣٢ ق.م", "٣٣١ ق.م"], "answer": 0, "exp": "عام ٣٣٤ ق.م هو العام الذي عبر فيه الإسكندر الدردنيل وانتصر في جرانيكوس وحاصر ميليتوس واستولى عليها."}, {"id": "u1_q8", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥٠)", "q": "انتصر الإسكندر الأكبر على الإمبراطور الفارسي في موقعة ........... عام ٣٣١ ق.م.", "options": ["جوجاميلا", "أفسوس", "بابل", "غزة"], "answer": 0, "exp": "معركة جوجاميلا (٣٣١ ق.م) هي المعركة الفاصلة التي هزم فيها الإسكندر الإمبراطور الفارسي دارا الثالث."}, {"id": "u1_q9", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٣٢)", "q": "دخل الإسكندر العاصمة الفارسية سارديس بعد انتصاره على الفرس عام ٣٣١ ق.م.", "answer": false, "exp": "خطأ. دخل الإسكندر سارديس (عاصمة إقليم ليديا في آسيا الصغرى) عام ٣٣٤ ق.م بعد معركة جرانيكوس، أما بعد جوجاميلا عام ٣٣١ ق.م فدخل بابل وشوشن."}, {"id": "u1_q10", "type": "tf", "source": "أسئلة المقرر (ص ١٢)", "q": "واصل الإسكندر الأكبر مطاردة الملك الفارسي الهارب فوراً بعد معركة إسوس (٣٣٣ ق.م) دون التوجه لمصر.", "answer": false, "exp": "خطأ. لم يواصل الإسكندر مطاردة ملك الفرس، بل حرص على الاستيلاء على السواحل الفينيقية (صيدا وصور) ومصر أولاً لتأمين ظهره وتموينه والسيطرة على خيراتها."}, {"id": "u1_q11", "type": "mcq", "source": "أسئلة المقرر (ص ١١)", "q": "من خلال دراسة النقاط الثماني للظروف العالمية، ما هي السلعة الثقافية التي زادت حاجة العالم اليوناني إليها من مصر؟", "options": ["الأخشاب", "أوراق البردي", "الرخام", "النحاس"], "answer": 1, "exp": "أوراق البردي المصري كانت أداة النهضة الثقافية اليونانية في العصر الكلاسيكي (النقطة الثامنة، ص ١١)."}, {"id": "u1_q12", "type": "mcq", "source": "أسئلة المقرر (ص ١١)", "q": "وقعت الحروب الفارسية اليونانية التي انهزم فيها الفرس في عامي:", "options": ["٦٦٤ و٥٢٥ ق.م", "٤٩٠ و٤٨٠ ق.م", "٤٨٥ و٤٦٥ ق.م", "٣٣٤ و٣٣٣ ق.م"], "answer": 1, "exp": "حربا ٤٩٠ و٤٨٠ ق.م انهزم فيهما الفرس، أما ٤٨٥ و٤٦٥ ق.م فهما ثورات المصريين ضد الفرس بمساعدة اليونان."}, {"id": "u1_q13", "type": "tf", "source": "أسئلة المقرر (ص ١٠–١١)", "q": "في أزمة أثينا عام ٤٤٦ ق.م وقع تبادل سلعي بين مصر واليونان (القمح المصري مقابل الفضة والمرتزقة اليونان).", "answer": true, "exp": "صحيح. وفق النقطة السادسة (ص ١١) تم التبادل السلعي في أزمة أثينا ٤٤٦ ق.م."}]}, {"id": "u2", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٢", "title": "سلبيات العصر الهللينستي في الشرق", "pages": "ص ١٢ – ١٤", "readTime": "٤ دقائق", "summary": "الحروب المستمرة حول جوف سوريا، بدعة زواج الأخ بأخته (بطلميوس الثاني وأرسينوي)، وشيوع جرائم قتل الأقارب داخل القصور الملكية.", "blocks": [{"type": "heading", "text": "أولاً: الحروب المستمرة حول إقليم جوف سوريا"}, {"type": "paragraph", "text": "اندلعت حروب مستمرة بين المملكتين المتنافستين: المملكة <strong>السيليوكية في الشام</strong> والمملكة <strong>البطلمية في مصر</strong>، وظلت مستمرة طيلة النصف الأول من القرن الثالث ق.م وما بعده. والسبب المحوري هو <strong>إقليم جوف سوريا</strong> (سوريا الجنوبية/الشام)، ذلك الإقليم الذي كان البطالمة منذ عهد <strong>بطلميوس الأول سوتير</strong> قد ضمّوه لأملاكهم ضمن حدودهم الشمالية الشرقية عام <strong>٣١٩ – ٣١٨ ق.م</strong>."}, {"type": "heading", "text": "ثانياً: ظهور بدعة زواج الأخ بأخته بين أفراد البيت الحاكم"}, {"type": "paragraph", "text": "بدأت هذه الظاهرة بين <strong>بطلميوس الثاني فيلادلفوس</strong> وأخته <strong>أرسينوي (الثانية)</strong> التي تزوجها وكانت ذات تأثير كبير عليه؛ حتى أنه صنع لها عملة خاصة بها تقديراً لها من ناحية، ثم سمح بتأليهها وعبادتها إلى جانبه وفي حياتهما منذ عام <strong>٢٧٢/٢٧١ ق.م</strong>."}, {"type": "callout", "variant": "gold", "title": "موقف اليونانيين والمجتمع من هذه البدعة", "text": "رغم أن اليونانيين أنفسهم كانوا يستنكرون الزواج من الأشقاء كما استنكرته الحضارات الشرقية خارج دائرة البيت الملكي، فإن الإدارة المقدونية الحاكمة سخّرت كل أبواق الدعاية من <strong>شعراء وكهنة</strong> حتى تجعل ذلك مستساغاً وتحقق هدفها السياسي والوراثي."}, {"type": "heading", "text": "ثالثاً: شيوع ظاهرة قتل الإخوة والأخوات والأمهات والزوجات"}, {"type": "paragraph", "text": "أصبحت التصفيات الجسدية سمة من سمات القصور الملكية المقدونية كوسيلة سهلة للتخلص من كل المنافسين لطموحات ونزوات أفراد الأسرة الحاكمة، ومن أبرز الأمثلة التي أوردتها د. شروق السيد:"}, {"type": "list", "items": ["<strong>مقتل والدة الملك بطلميوس الرابع فيلوباتور وأخيه ماجاس:</strong> وتشير أصابع الاتهام فيه إلى فيلوباتور نفسه أو أعوانه.", "<strong>مقتل برنيكي ابنة الملك بطلميوس الثاني فيلادلفوس وطفلها (٢٥٣ ق.م):</strong> كان فيلادلفوس قد زوجها زيجة سياسية للملك السيليوكي أنطيوخوس الثاني، وكان قتلها مع طفلها في سوريا أحد الأسباب الرئيسية لقيام <strong>بطلميوس الثالث يوارجتيس</strong> بالحرب السورية الثالثة انتقاماً لأخته والأخذ بثأرها.", "<strong>التمثيل بجثة أخايوس (٢١٣ ق.م):</strong> أقدم الملك السيليوكي <strong>أنطيوخوس الثالث</strong> في عام ٢١٣ ق.م على التمثيل بجثة ابن عمه أخايوس، وتصفها المؤلفة بأنها أبشع جريمة إنسانية فيما قبل الميلاد لا يفوقها إلا ما فعله أباطرة الرومان بعد الميلاد مثل ما فعله <strong>نيرون مع أمه</strong> في منتصف القرن الأول الميلادي."]}, {"type": "table", "caption": "ملخص أبرز الجرائم والوقائع السياسية في الفصل الأول (ص ١٢–١٤)", "headers": ["الحدث / الظاهرة", "العام", "الأطراف والنتيجة"], "rows": [["ضم بطلميوس الأول لإقليم جوف سوريا", "٣١٩–٣١٨ ق.م", "شرارة الحروب السورية الطويلة مع السيليوكيين"], ["تأليه وعبادة أرسينوي إلى جانب بطلميوس الثاني", "٢٧٢/٢٧١ ق.م", "تقنين بدعة زواج الأشقاء بدعاية الشعراء والكهنة"], ["الزيجة السياسية وقتل برنيكي وطفلها", "٢٥٣ ق.م (القتل بعد وفاة أنطيوخوس الثاني)", "سبب رئيسي لاندلاع الحرب السورية الثالثة بقيادة بطلميوس الثالث"], ["التمثيل بجثة أخايوس", "٢١٣ ق.م", "قام به الملك السيليوكي أنطيوخوس الثالث ضد ابن عمه"]]}], "quiz": [{"id": "u2_q1", "type": "tf", "source": "أسئلة المقرر (ص ١٢)", "q": "ضمّ البطالمة إقليم جوف سوريا إلى أملاكهم منذ عهد بطلميوس الأول سوتير عام ٣١٩–٣١٨ ق.م.", "answer": true, "exp": "صحيح. ضم بطلميوس الأول إقليم جوف سوريا ضمن حدوده الشمالية الشرقية عام ٣١٩–٣١٨ ق.م، مما فجّر صراعاً طويلاً مع السيليوكيين."}, {"id": "u2_q2", "type": "tf", "source": "أسئلة المقرر (ص ١٢–١٣)", "q": "كان المجتمع اليوناني العادي يرحب بزواج الأخ بأخته باعتباره تقليداً يونانياً أصيلاً.", "answer": false, "exp": "خطأ. كان اليونانيون يستنكرون الزواج من الأشقاء، غير أن الإدارة المقدونية سخّرت الشعراء والكهنة لتبرير زواج بطلميوس الثاني بأخته أرسينوي."}, {"id": "u2_q3", "type": "mcq", "source": "أسئلة المقرر (ص ١٢–١٣)", "q": "في أي عام سمح بطلميوس الثاني بتأليه أخته وزوجته أرسينوي وعبادتها إلى جانبه؟", "options": ["٣٠٥/٣٠٤ ق.م", "٢٨٥/٢٨٤ ق.م", "٢٧٢/٢٧١ ق.م", "٢٤٦/٢٤٥ ق.م"], "answer": 2, "exp": "بدأ تأليه أرسينوي وعبادتها إلى جانب بطلميوس الثاني في حياتهما منذ عام ٢٧٢/٢٧١ ق.م."}, {"id": "u2_q4", "type": "mcq", "source": "أسئلة المقرر (ص ١٣)", "q": "كان قتل برنيكي ابنة بطلميوس الثاني فيلادلفوس وطفلها سبباً مباشراً لقيام:", "options": ["الحرب السورية الأولى", "الحرب السورية الثانية", "الحرب السورية الثالثة", "معركة رفح"], "answer": 2, "exp": "شنّ بطلميوس الثالث يورجتيس الحرب السورية الثالثة انتقاماً لمقتل أخته برنيكي وطفلها في سوريا."}, {"id": "u2_q5", "type": "mcq", "source": "أسئلة المقرر (ص ١٣)", "q": "من الملك السيليوكي الذي مثّل بجثة ابن عمه أخايوس عام ٢١٣ ق.م؟", "options": ["أنتيوخوس الأول", "أنتيوخوس الثاني", "أنتيوخوس الثالث", "أنتيوخوس الرابع"], "answer": 2, "exp": "أقدم أنطيوخوس الثالث السيليوكي عام ٢١٣ ق.م على التمثيل بجثة ابن عمه أخايوس، وشبهتها المؤلفة بما فعله نيرون مع أمه لاحقاً."}, {"id": "u2_q6", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٢٢)", "q": "اندلعت الحربان السوريتان الأولى والثانية بين الملك فيلادلفوس الثاني والملك السيليوكي أنتيوخوس الثاني.", "answer": false, "exp": "خطأ. اندلعت الحرب السورية الأولى ضد أنتيوخوس الأول، بينما كانت الثانية ضد أنتيوخوس الثاني."}, {"id": "u2_q7", "type": "tf", "source": "أسئلة المقرر (ص ١٣)", "q": "صنع بطلميوس الثاني لأخته وزوجته أرسينوي عملة خاصة بها تقديراً لها.", "answer": true, "exp": "صحيح. صنع لها عملة خاصة ثم سمح بتأليهها وعبادتها إلى جانبه منذ ٢٧٢/٢٧١ ق.م."}, {"id": "u2_q8", "type": "mcq", "source": "أسئلة المقرر (ص ١٣)", "q": "شبهت المؤلفة ما فعله أنطيوخوس الثالث بابن عمه أخايوس (٢١٣ ق.م) بما فعله الإمبراطور الروماني ........... مع أمه.", "options": ["أغسطس", "نيرون", "تراجان", "تيبريوس"], "answer": 1, "exp": "نيرون مع أمه في منتصف القرن الأول الميلادي (ص ١٣–١٤)."}, {"id": "u2_q9", "type": "tf", "source": "أسئلة المقرر (ص ١٣)", "q": "أُتهم الملك بطلميوس الرابع فيلوباتور أو أعوانه بالوقوف وراء مقتل والدته وأخيه ماجاس.", "answer": true, "exp": "صحيح. تشير أصابع الاتهام إلى فيلوباتور أو أعوانه (ص ١٣)."}]}, {"id": "u3", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٣", "title": "مصر في عهد الإسكندر الأكبر ودور كليومينيس النقراطيسي الاقتصادي", "pages": "ص ١٤ – ١٨", "readTime": "٦ دقائق", "summary": "سياسة الإسكندر الدينية في منف وسيوة، تأسيس الإسكندرية عند راقودة وفاروس، التقسيم الإداري والحامية العسكرية، واحتكار كليومينيس لتجارة القمح.", "blocks": [{"type": "heading", "text": "أولاً: السياسة الدينية والثقافية للإسكندر في مصر"}, {"type": "paragraph", "text": "كان الإسكندر سياسياً ماهراً بقدر ما كان قائداً نابغة يحسن معاملة الناس وكسب ودهم؛ فبمجرد وصوله مصر رحّب المصريون به كمنقذ لهم من الفرس (مع التحليل النقدي لاحقاً بأنه كان موقفاً تكتيكياً ذكياً)، وبادلهم وداً بود:"}, {"type": "list", "items": ["تقرب من المصريين في <strong>منف</strong> وزار معبد الإله <strong>بتاح</strong> وقدم له القرابين، وقيل إنه نصّب نفسه فرعوناً بالزي الفرعوني حسب التقاليد المصرية القديمة.", "أرضى اليونانيين فأقام لهم مهرجاناً موسيقياً ورياضياً وفقاً لتقاليدهم.", "<strong>تأسيس الإسكندرية:</strong> توجه إلى شمال الدلتا بحذاء الفرع الغربي حتى وصل إلى قرية مصرية تُسمّى <strong>راقودة</strong> تقابلها في البحر مباشرة جزيرة صغيرة تُسمّى <strong>فاروس</strong>، فأصدر أوامره بإنشاء مدينة الإسكندرية لتكون عاصمة أحدث لولاية مصر في إمبراطوريته الواسعة.", "<strong>رحلة واحة سيوة (معبد الوحي للإله آمون):</strong> اختلفت الآراء حول دافع الإسكندر لهذه المخاطرة في الصحراء الغربية إلى تفسيرين رئيسيين: (١) اقتناعه بتعاليم أستاذه <strong>أرسطو</strong> بضرورة تأليه القائد، (٢) تأثره بالثقافة الأسطورية البطولية لأبطال اليونان القدماء أمثال <strong>برسيوس وهيراكليس</strong> وإضافة حلقة دينية تليق بشخصيته. وترى المؤلفة أنه لا مانع أن يكون السبب <strong>مزيجاً من التفسيرين</strong>."]}, {"type": "heading", "text": "ثانياً: النظام الإداري والحامية العسكرية في عهد الإسكندر"}, {"type": "table", "caption": "تنظيم الإسكندر الإداري والعسكري لمصر قبل مغادرته لاستكمال فتوحاته الشرقية", "headers": ["القطاع", "التفاصيل الدقيقة"], "rows": [["التقسيم الإداري الرئيسي", "أقرّ النظام المصري القديم (الصعيد Ano Aigyptos والدلتا) وعهد بإدارة كل قسم فيهما إلى <strong>موظف مصري</strong>."], ["المقاطعتان الجديدتان", "أنشأ مقاطعتين جديدتين: واحدة في شرق الدلتا سمّاها <strong>العربية (Arabia)</strong>، والثانية في غرب الدلتا سمّاها <strong>ليبيا (Libye)</strong>، وعيّن عليهما <strong>حاكمين يونانيين</strong> من العناصر اليونانية المقيمة في مصر لدرايتهم بها."], ["الجيش (المشاة والفرسان)", "عيّن <strong>قائدين مقدونيين</strong> لقيادة قوات المشاة والفرسان."], ["الأسطول البحري", "عيّن قائداً (<strong>يونانياً في الغالب</strong>) لقيادة الأسطول."], ["الحاميات والمعسكرات الدائمة", "عيّن قادة آخرين للوحدات العسكرية الصغيرة في المعسكرات الدائمة في <strong>ممفيس</strong> (عاصمة مصر القديمة آنذاك) و<strong>بلوزيوم عند الفرما</strong> بالقرب من العريش."]]}, {"type": "callout", "variant": "warn", "title": "أبرز عيب في نظام الإسكندر الإداري", "text": "كشف هذا النظام عن نقص ظاهر، وهو <strong>عدم وجود منصب حاكم عام للبلاد</strong>، وإنما وُزّعت السلطة بعناية شديدة بين المشرفين على الإدارة والشؤون العسكرية والشؤون المالية (مبدأ فرق تسد لمنع انفراد قائد واحد بمصر!)."}, {"type": "heading", "text": "ثالثاً: دور كليومينيس النقراطيسي التاريخي (النظام الاقتصادي)"}, {"type": "paragraph", "text": "عيّن الإسكندر الأكبر <strong>كليومينيس اليوناني النقراطيسي</strong> مسؤولاً عن الإشراف على الخزانة والشؤون المالية. ولم يكن كليومينيس مجرد موظف كفء ينفذ التعليمات، بل كان تاجراً ومالياً من نوع فريد ذا ذكاء حاد وخبرة نادرة بالسوق المصرية وأسواق البحر المتوسط؛ فعامل المالية المصرية كما يعامل التاجر الطموح ماله الخاص، وتاجر باسم الدولة. وقد قامت سياسته على <strong>احتكار أهم مصادر الثروة في مصر وهو القمح</strong> عبر الخطوات الخمس التالية:"}, {"type": "list", "ordered": true, "items": ["اتفق مع المزارعين والفلاحين على <strong>شراء القمح منهم مباشرة بالسعر الذي كانوا يصدرون به</strong>.", "<strong>قضى على الوسطاء والتجار</strong> المصريين والمحليين.", "استخدم <strong>شبكة متقنة من السماسرة</strong> تتبعه وتزوده بأخبار الأسعار العالمية للقمح وأماكن ندرته.", "استغل الضائقة الاقتصادية للشعوب في أي مكان وباع القمح بأسعار تراوحت ما بين <strong>٣ إلى ٥ أضعاف سعره العادي</strong>.", "اشتهر بـ <strong>الخديعة والحيلة وابتزاز وإرهاب طبقة الكهنة</strong>؛ إذ اخترع الروايات والأكاذيب لإجبارهم على دفع الأموال لإضعاف مركزهم المالي ونقل ثرواتهم إلى خزائنه."]}, {"type": "paragraph", "text": "كان كليومينيس يضع الدخل في خزانة الحكومة التي سلمها مكرهاً لبطلميوس الأول عند قدومه بعد وفاة الإسكندر. وقد أسعدت سياسته الإسكندر فأبقاه في منصبه طوال حياته، ولم يخلعه إلا <strong>بطلميوس الأول</strong> الذي <strong>لفق له عدة تهم وتخلص منه</strong> طمعاً في الأموال التي جمعها وخوفاً من مكانته ومقدرته في مصر واحتكاره لتصدير القمح على مستوى العالم القديم."}], "quiz": [{"id": "u3_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٣٣)", "q": "اتفق المشرف على الخزانة العامة في عهد الإسكندر (كليومينيس) مع الفلاحين المصريين على شراء القمح منهم مباشرة بسعر التصدير.", "answer": true, "exp": "صحيح. نص الكتاب (ص ١٧): اتفق مع المزارعين والفلاحين على شراء القمح منهم مباشرة بالسعر الذي كانوا يصدرون به."}, {"id": "u3_q2", "type": "tf", "source": "امتحان ديسمبر ٢٠١٤ (مُحوّل من صحّح العبارة)", "q": "قبل أن يغادر الإسكندر الرابع مصر عيّن شخصاً سورياً يدعى أنتيجونوس على الخزانة العامة.", "answer": false, "exp": "خطأ. الذي غادر مصر هو الإسكندر الأكبر، وعيّن شخصاً يونانياً من نقراطيس يدعى كليومينيس النقراطيسي على الخزانة العامة."}, {"id": "u3_q3", "type": "tf", "source": "امتحان ديسمبر ٢٠١٤ (مُحوّل من صحّح العبارة)", "q": "عيّن بطلميوس الثاني قائدين يونانيين لقيادة قوات المشاة والفرسان في برقة.", "answer": false, "exp": "خطأ. الإسكندر الأكبر هو من عيّن قائدين مقدونيين لقيادة قوات المشاة والفرسان في مصر."}, {"id": "u3_q4", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥٣)", "q": "بعد أن أنهى الإسكندر الأكبر رحلته إلى واحة سيوة عاد بالطريق المباشر عبر الصحراء إلى:", "options": ["الإسكندرية", "كانوب", "برقة", "ممفيس"], "answer": 3, "exp": "عاد الإسكندر من واحة سيوة بالطريق المباشر عبر الصحراء إلى ممفيس (منف) عاصمة مصر القديمة."}, {"id": "u3_q5", "type": "mcq", "source": "أسئلة المقرر (ص ١٤)", "q": "تأسست مدينة الإسكندرية عند قرية مصرية قديمة كانت تُسمى ........... وتواجهها جزيرة ...........", "options": ["كانوب – فيلة", "راقودة – فاروس", "سايس – روما", "منف – إلفنتين"], "answer": 1, "exp": "أمر الإسكندر بإنشاء مدينة الإسكندرية عند قرية راقودة المواجهة لجزيرة فاروس الصغيرة."}, {"id": "u3_q6", "type": "mcq", "source": "أسئلة المقرر (ص ١٧)", "q": "تراوح السعر الذي كان كليومينيس النقراطيسي يبيع به القمح المصري عند أزمات الشعوب ما بين:", "options": ["ضعف إلى ضعفين", "٣ إلى ٥ أضعاف سعره العادي", "١٠ أضعاف سعره العادي", "نصف سعره العادي"], "answer": 1, "exp": "استغل كليومينيس الضائقة الاقتصادية للشعوب فباع القمح بـ ٣ إلى ٥ أضعاف سعره العادي."}, {"id": "u3_q7", "type": "mcq", "source": "أسئلة المقرر (ص ١٥)", "q": "المقاطعة الجديدة التي أنشأها الإسكندر شرق الدلتا وعيّن عليها حاكماً يونانياً هي مقاطعة:", "options": ["ليبيا (Libye)", "أرابيا / العربية (Arabia)", "ثيبايس", "برقة"], "answer": 1, "exp": "أنشأ الإسكندر العربية (Arabia) شرق الدلتا وليبيا (Libye) غرب الدلتا، وعيّن على كل منهما حاكماً يونانياً."}, {"id": "u3_q8", "type": "tf", "source": "أسئلة المقرر (ص ١٨)", "q": "تميّز نظام حكم الإسكندر في مصر بوجود منصب حاكم عام واحد تتجمع في يديه جميع السلطات.", "answer": false, "exp": "خطأ. أبرز عيوب نظامه هو عدم وجود حاكم عام للبلاد، بل وزّع السلطة بين المشرفين على الإدارة والعسكرية والمالية."}, {"id": "u3_q9", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٣٩)", "q": "في طريق عودته من ........... قرر الإسكندر تقسيم قواته لقسمين أحدهما يعود براً تحت قيادته والآخر بحراً تحت قيادة نيارخوس.", "options": ["الإسكندرية", "واحة سيوة", "شرق آسيا", "غرب آسيا"], "answer": 2, "exp": "أثناء عودته من شرق آسيا (الهند)، قسّم الإسكندر جيشه فعاد هو براً وعاد الأسطول بحراً بقيادة نيارخوس."}, {"id": "u3_q10", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥١)", "q": "انتقل الإسكندر الأكبر من مقدونيا عبر مضيق الدردنيل إلى ........... والتقى بأول جيوش الفرس عند نهر جرانيكوس.", "options": ["اليونان", "طروادة", "فارس", "ترافيا"], "answer": 1, "exp": "عبر الإسكندر مضيق الدردنيل إلى طروادة (بآسيا الصغرى) ثم التقى بأول جيوش الفرس عند نهر جرانيكوس (٣٣٤ ق.م)."}, {"id": "u3_q11", "type": "mcq", "source": "أسئلة المقرر (ص ١٤–١٥)", "q": "أحد التفسيرين لزيارة الإسكندر لمعبد الوحي بسيوة يرجع إلى اقتناعه بتعاليم أستاذه ........... بضرورة تأليه القائد.", "options": ["أفلاطون", "أرسطو", "سقراط", "فيثاغورس"], "answer": 1, "exp": "التفسير الأول: تعاليم أرسطو؛ التفسير الثاني: الثقافة البطولية لبرسيوس وهيراكليس (ص ١٤–١٥)."}, {"id": "u3_q12", "type": "mcq", "source": "أسئلة المقرر (ص ١٦)", "q": "ترك الإسكندر الأكبر وحدات عسكرية دائمة في كل من:", "options": ["طيبة وأسوان", "ممفيس وبلوزيوم (الفرما)", "برقة وسيوة", "أخميم وإدفو"], "answer": 1, "exp": "في معسكرات دائمة بممفيس (منف) وبلوزيوم عند الفرما بالقرب من العريش (ص ١٦)."}, {"id": "u3_q13", "type": "tf", "source": "أسئلة المقرر (ص ١٨)", "q": "أبقى الإسكندر الأكبر كليومينيس النقراطيسي في منصبه طوال حياته ولم يخلعه إلا بطلميوس الأول.", "answer": true, "exp": "صحيح. أسعدت سياسة كليومينيس الإسكندر، أما بطلميوس الأول فلفق له تهماً وتخلص منه."}]}, {"id": "u4", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٤", "title": "بطلميوس الأول سوتير — السلطة الملكية وأغرقة الإدارة البطلمية", "pages": "ص ١٩ – ٢٣", "readTime": "٦ دقائق", "summary": "مصادر دراسة بطلميوس الأول (ديودوروس وأريانوس والبرديات)، تحول الحكم من مقدوني إلى شرقي مطلق ومؤلَّه، وأغرقة الإدارة وهجرة المرتزقة اليونانيين.", "blocks": [{"type": "heading", "text": "أولاً: بطلميوس الأول بن لاجوس (سوتير) ومصادر تاريخه"}, {"type": "paragraph", "text": "حكم بطلميوس الأول مصر <strong>والياً (ستراباً) من ٣٢٣ ق.م حتى ٣٠٥/٣٠٤ ق.م</strong>، ثم <strong>ملكاً من ٣٠٥/٣٠٤ ق.م حتى ٢٨٣/٢٨٢ ق.م</strong> (ويُشار في موضع آخر ص ١٩ إلى ٣٢٣–٢٨٥ ق.م بحساب فترة الإشراك مع ابنه)."}, {"type": "list", "items": ["<strong>مصادر السياسة الخارجية:</strong> يُعد المؤرخان <strong>ديودوروس الصقلي (٦٠–٣٠ ق.م)</strong> و<strong>أريانوس (١١٧–١٣٨م)</strong> من أهم المصادر الكلاسيكية وإن كانا غير معاصرين.", "<strong>مصادر السياسة الداخلية:</strong> نتائج الحفائر والمادة الأثرية من <strong>نقوش وعملة وأوراق بردي</strong>. لكن معظم الوثائق البردية المكتشفة لا تؤرخ بحكم بطلميوس الأول (فهي نادرة ومشتتة الموضوعات)، بل يعود أغلبها إلى عهد <strong>بطلميوس الثاني فيلادلفوس</strong> بدءاً من منتصف القرن الثالث ق.م."]}, {"type": "heading", "text": "ثانياً: السلطة الملكية (أولى هزائم النظم المقدونية أمام الشرقية)"}, {"type": "table", "caption": "مقارنة جوهرية بين النظام المقدوني والنظام الشرقي الذي تبنّاه البطالمة", "headers": ["وجه المقارنة", "النظام المقدوني الأصلي", "النظام الشرقي (الذي تبناه البطالمة)"], "rows": [["تعيين الملك", "حق مطلق للجيش المقدوني وحده", "مطلق وراثي لا يتدخل فيه الشعب أو الجيش"], ["صفة الحاكم", "غير مؤلَّه ولا وراثي بالضرورة", "ملك إله ابن إله (فرعون مصر وابن إله)"], ["الملكية والسلطة", "محدودة بتقاليد وأعراف مقدونية", "الملك هو الدولة ذاتها؛ يملك كل شيء في كل الأوقات، وهو الرئيس الفعلي سياسياً وعسكرياً ودينياً واجتماعياً"]]}, {"type": "paragraph", "text": "توضح د. شروق أن البطالمة قبل عام <strong>٣٠٥ ق.م</strong> كان يُسمى حاكمهم اسمياً من الناحية الشكلية فقط، أما بعد إعلان الملكية (٣٠٥ ق.م) فقد أصبح الحاكم يُسمى رسمياً بـ <strong>الملك الإله ابن الإله</strong>."}, {"type": "heading", "text": "ثالثاً: أغرقة الإدارة البطلمية وتشجيع الهجرة اليونانية"}, {"type": "paragraph", "text": "لم يجد بطلميوس الأول بداً من استخدام آلاف اليونانيين الموجودين قبله في مصر ومن جاءوا في جيشه، فتخذ سياسة ثابتة تمثلت في <strong>تنظيم وتشجيع الهجرة اليونانية إلى مصر</strong>:"}, {"type": "list", "items": ["<strong>منح الأراضي (نظام الإقطاعيات العسكرية):</strong> منح الجنود اليونانيين أراضي يقيمون عليها ويعيشون من ريعها وقت السلم، وعمّم هذا النظام على موظفي المملكة في وقت لم تكن فيه المرتبات الشهرية قد عُرفت بعد.", "<strong>الاستقطاب العلمي وشهادة ثيوفراستوس:</strong> اشتهر بطلميوس بالكرم مما جذب العلماء والفلاسفة والأدباء إلى الإسكندرية. وقد عبّر <strong>ثيوفراستوس (تلميذ أرسطو)</strong> عن عجبه الشديد من بلد يكرم وفادة العلماء فيقيمون مجاناً ويأكلون مجاناً ويأخذون رواتب شهرية من أجل أن يتفلسفوا!", "<strong>استيعاب المرتزقة:</strong> وصل إلى مصر <strong>٨٠٠٠ جندي مرتزقة يوناني</strong> كانوا في جيش ديمتريوس عقب هزيمته في <strong>معركة غزة عام ٣١٢ ق.م</strong> أمام بطلميوس الأول، فأمر بتوزيعهم داخل مصر.", "<strong>تقييم الثراء البطلمي:</strong> رغم حرص البطالمة الأوائل على تجميع الثروات واستثمار الأراضي، فإن هذا الثراء المادي <strong>لم يستفد منه الشعب المصري شيئاً</strong>، بل ذهب كله لصالح الحاكم البطلمي وبطانته المقدونية والموظفين اليونانيين."]}], "quiz": [{"id": "u4_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ١)", "q": "معظم الوثائق البردية الديموطيقية التي تخص العصر البطلمي في مصر تؤرخ بفترة حكم الملك فيلادلفوس.", "answer": true, "exp": "صحيح. أشار الكتاب (ص ١٩) إلى ندرة وتشتت وثائق بطلميوس الأول، بينما يعود أغلب الوثائق البردية إلى حكم بطلميوس الثاني فيلادلفوس."}, {"id": "u4_q2", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٣)", "q": "من بنود اتفاقية بابل (صلح ٣١١ ق.م) تنازل بطلميوس بن لاجوس عن إقليم جوف سوريا.", "answer": false, "exp": "خطأ. لم يتنازل بطلميوس الأول عن جوف سوريا بل تمسك به؛ واعتُبر إقليماً بطلمياً منذ ٣١٩/٣١٨ ق.م (كما كانت اتفاقية بابل الأولى في ٣٢٣ ق.م)."}, {"id": "u4_q3", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٥)", "q": "أقام البطالمة نظمهم المالية والاقتصادية في مصر على أسس شرقية مع إضفاء الصبغة الإغريقية عليها.", "answer": true, "exp": "صحيح. تبنى البطالمة أسلوب الحكم الشرقي المطلق والاحتكار المصري القديم مع إدارته بصبغة وكوادر إغريقية."}, {"id": "u4_q4", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥٧)", "q": "تولى بوليبرخون أحد قادة الإسكندر الأكبر وصاية العرش بعد وفاة ........... عام ٣١٩ ق.م.", "options": ["برديكاس", "أنتيباتروس", "كراتيروس", "أنتيجونوس"], "answer": 1, "exp": "عقب وفاة أنتيباتروس عام ٣١٩ ق.م أوصى بالوصاية إلى بوليبرخون، ما أثار صراعاً مع ابنه كاسندر."}, {"id": "u4_q5", "type": "mcq", "source": "أسئلة المقرر (ص ٢٠)", "q": "أصبح بطلميوس الأول ملكاً على مصر (بدلاً من والٍ) بدءاً من عام:", "options": ["٣٢٣ ق.م", "٣١٢ ق.م", "٣٠٥/٣٠٤ ق.م", "٢٨٣/٢٨٢ ق.م"], "answer": 2, "exp": "حكم بطلميوس الأول والياً من ٣٢٣ إلى ٣٠٥/٣٠٤ ق.م، ثم ملكاً من ٣٠٥/٣٠٤ إلى ٢٨٣/٢٨٢ ق.م."}, {"id": "u4_q6", "type": "mcq", "source": "أسئلة المقرر (ص ٢٢)", "q": "من هو تلميذ أرسطو الذي تعجب من كرم بطلميوس مع العلماء والفلاسفة وإقامتهم وأكلهم ورواتبهم المجانية؟", "options": ["ديودوروس الصقلي", "ثيوفراستوس", "أريانوس", "سترابون"], "answer": 1, "exp": "ثيوفراستوس (تلميذ أرسطو) هو صاحب القولة الشهيرة عن تكريم العلماء في الإسكندرية."}, {"id": "u4_q7", "type": "mcq", "source": "أسئلة المقرر (ص ٢٣)", "q": "كم بلغ عدد الجنود المرتزقة اليونان من جيش ديمتريوس الذين وصلوا لمصر عقب معركة غزة عام ٣١٢ ق.م؟", "options": ["٣٠٠٠ جندي", "٥٠٠٠ جندي", "٨٠٠٠ جندي", "١٥٠٠٠ جندي"], "answer": 2, "exp": "وصل ٨٠٠٠ جندي مرتزقة يوناني بعد هزيمة ديمتريوس في معركة غزة ٣١٢ ق.م."}, {"id": "u4_q8", "type": "tf", "source": "أسئلة المقرر (ص ٢١)", "q": "في النظام المقدوني الأصلي كان تعيين الملك حقاً وراثياً مطلقاً ولا يتدخل فيه الجيش.", "answer": false, "exp": "خطأ. العكس تماماً: في النظام المقدوني كان تعيين الملك حقاً مطلقاً للجيش المقدوني وحده وليس وراثياً، بينما في الشرق القديم كان مطلقاً وراثياً وإلهياً."}, {"id": "u4_q9", "type": "mcq", "source": "أسئلة المقرر (ص ٢٠)", "q": "من أهم المصادر الكلاسيكية غير المعاصرة التي يُعتمد عليها في دراسة السياسة الخارجية للبطالمة:", "options": ["ديودوروس الصقلي وأريانوس", "هوميروس وهيسيود", "فيرجيل وأوفيد", "مانيتون فقط"], "answer": 0, "exp": "ديودوروس الصقلي (٦٠–٣٠ ق.م) وأريانوس (١١٧–١٣٨ م) هما أهم المصادر الكلاسيكية للسياسة الخارجية (ص ٢٠)."}, {"id": "u4_q10", "type": "tf", "source": "أسئلة المقرر (ص ٢٢)", "q": "كانت المرتبات الشهرية معروفة ومطبقة لكل جنود بطلميوس الأول بدلاً من منح الأراضي.", "answer": false, "exp": "خطأ. منح بطلميوس الجنود والموظفين أراضي يعيشون من ريعها وقت السلم في وقت لم تكن المرتبات الشهرية معروفة فيه بعد (ص ٢٢)."}, {"id": "u4_q11", "type": "tf", "source": "أسئلة المقرر (ص ٢٣)", "q": "استفاد الشعب المصري بشكل مباشر وعادل من الثراء المادي الذي جمعه البطالمة الأوائل.", "answer": false, "exp": "خطأ. لم يستفد الشعب المصري شيئاً بل ذهب الثراء لصالح الحاكم البطلمي وبطانته المقدونية والموظفين اليونان."}]}, {"id": "u5", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٥", "title": "الديانة الجديدة — سيرابيس وعبادة إيزيس وانتشارها العالمي", "pages": "ص ٢٣ – ٣٥", "readTime": "٩ دقائق", "summary": "خلق إله يوحّد شعوب المملكة (أوزير أبيس ← سيرابيس)، قصة سينوب، أسطورة ورموز وطقوس إيزيس، اكتساحها للمتوسط وروما، وتأثيرها على المسيحية.", "blocks": [{"type": "heading", "text": "أولاً: دوافع إيجاد ديانة جديدة وإله موحد (سيرابيس)"}, {"type": "paragraph", "text": "ضمّ المجتمع المصري في أواخر القرن الرابع ق.م خليطاً من غالبية مصرية، وأجانب في المدن الكبرى (يونانيين، سوريين، فينيقيين، فرس، يهود) وفوقهم المقدونيون. وبعد استقلال الدولة البطلمية عام ٣٠٥ ق.م سعى بطلميوس الأول سوتير إلى تحقيق <strong>الوحدة الدينية ضماناً للاستقرار السياسي والولاء لزعامة دينية واحدة</strong> يسهل توجيهها وإخضاعها عند الضرورة."}, {"type": "list", "items": ["اختار بطلميوس الأول الإله المصري <strong>أوزير أبيس</strong> وأجرى عليه تعديلين: (١) <strong>تغيير اسمه إلى سيرابيس (Serapis)</strong> ليسهل نطقه على الأجانب وليبدو مغايراً للأصل المصري، (٢) <strong>تصويره على هيئة إنسان (رجل ملتحٍ)</strong> على غرار تماثيل الآلهة اليونانية بدلاً من رمزه المصري القديم (العجل).", "بنى له معبداً كبيراً في الإسكندرية في <strong>الحي الشعبي (وليس الحي الملكي!)</strong>، وظل المعبد الرئيسي والرسمي لعبادته.", "<strong>رواية سينوب (Sinope):</strong> يُروى أن بطلميوس رأى إلهاً في منامه يأمره بإحضاره من سينوب، وجزم بعض المؤرخين بأن رواية الحلم والتمثال عملية احتيال مدبَّرة.", "تشير الأدلة الأثرية إلى أن عبادة سيرابيس كانت <strong>معروفة ومنتشرة خارج مصر أكثر من داخلها</strong>."]}, {"type": "heading", "text": "ثانياً: عبادة إيزيس — أصلها ورموزها وطقوسها"}, {"type": "paragraph", "text": "تكوّن الثالوث المعبود في العالم الهللينستي (وبخاصة حوض بحر إيجة) من <strong>سيرابيس وإيزيس وأنوبيس</strong>. غير أن عبادة <strong>إيزيس</strong> كانت الأقوى والأكثر انتشاراً، ولولاها ما دخل سيرابيس عالم البحر المتوسط."}, {"type": "list", "items": ["<strong>الأسطورة والاقتران:</strong> لأن سيرابيس هو الصورة اليونانية لأوزوريس، اختار صناع الديانة الجديدة إيزيس زوجة له. وتروي الأسطورة قتل <strong>ست</strong> (إله الشر) لأخيه أوزوريس، ووفاء إيزيس في جمع أجزائه بمساعدة <strong>أنوبيس</strong> (إله التحنيط) وإعادته للحياة بتعويذات سحرية ليصبح سيد العالم السفلي، ثم إنجابها <strong>حورس</strong> الذي انتقم لأبيه.", "<strong>مرادفات إيزيس عند الإغريق:</strong> شبّهوها قديماً بـ <strong>ديميتر (Demeter)</strong>، وفي عهد البطالمة بـ <strong>أفروديت وهيرا وأثينا</strong>.", "<strong>رموز العبادة الأربعة:</strong> (١) أوزوريس إله الشمس والحصاد، (٢) الأم إيزيس وطفلها حورس كرمز للرحمة، (٣) حورس محارباً يذبح الأفعوان ست، (٤) مفتاح الحياة <strong>عنخ</strong> رمز الخلود.", "<strong>الطقوس السنوية الكبرى (بحسب أبوليوس):</strong> عيد <strong>سفينة إيزيس (Navigium Isidis)</strong> في <strong>٥ مارس</strong> (أقنعة ومواكب وإنزال السفينة المقدسة للماء)، واحتفال <strong>العثور على أوزوريس</strong> في <strong>شهر نوفمبر</strong> (مشاهد درامية تمثل الموت والبعث)."]}, {"type": "heading", "text": "ثالثاً: اكتساح ديانة إيزيس للبحر المتوسط وروما"}, {"type": "table", "caption": "مراحل انتشار ومواجهة عبادة إيزيس وسيرابيس في روما", "headers": ["المرحلة / التاريخ", "الحدث التاريخي"], "rows": [["حوالي ٣٠٠ ق.م", "ظهور العبادة في صقلية وجنوب إيطاليا، وإقامة معبد لسيرابيس في بوتيولي (Puteoli)."], ["القرن الثاني ق.م", "انتقال العبادة إلى روما عبر الإغريق، وكان معظم أتباعها من العبيد والمعتقين والأجانب وفقراء الرومان (وبعض سيدات الأرستقراطية)."], ["١٨٦ و١٦٨ ق.م", "ارتياب الحكومة الرومانية من نشاط باخوس (١٨٦ ق.م)، ثم أمر أحد قنصلي ١٦٨ ق.م بهدم هياكل إيزيس وسيرابيس داخل روما، مع السماح بها خارج الأسوار (Extra Pomerium)."], ["عصر الدكتاتور سلا", "تنظيم جمعيات دينية في ساحة مارس وإقامة معبد لسيرابيس بروما، رغم أمر السناتو بتدمير معابد الآلهة الشرقية ٥ مرات في الأربعين عاماً التالية."], ["عصر كاليجولا", "تحول جذري نحو الترحيب؛ فشجّع كاليجولا العبادة وضمهما لقائمة عبادات الدولة، مُناقضاً سياسة أغسطس وتيبريوس."], ["أسرة فلافيوس (العصر الذهبي)", "أغدق <strong>فسبسيان</strong> أفضاله عليها (أنقذت إيزيس ابنه دوميتيان وشدّ سيرابيس أزر فسبسيان كما روى سويتونيوس)، وعُثر على نقش لـ «إيزيس التي لا تُقهر» (Isis Invicta)."]]}, {"type": "callout", "variant": "gold", "title": "لماذا اجتاحت إيزيس العالم القديم؟ (بردية إيوس ورأي تارن وميرسيا إلياد)", "text": "بحسب <strong>تارن</strong>، لم تجد المرأة العادية رابطة مع أثينا (ربة الرجل والحكمة) أو أرتيميس (العذراء الباردة)، لكنها وجدت في إيزيس «<strong>مجد النساء / فخر النساء</strong>» لأنها زوجة وأم قاست مثل البشر. وتقول عقيدة إيزيس في <strong>بردية إيوس (Ios)</strong>: «أنا إيزيس... أنا التي ألّفت بين قلبي الزوج والزوجة وابتدعت عقد الزواج». كما يرصد المؤرخون (ومنهم <strong>ميرسيا إلياد</strong>) أن تصوير إيزيس ترضع حورس (<strong>Isis Lactans</strong>) أثّر في تصوير العذراء وطفلها (<strong>Mary Lactans</strong>)، وحورس وست في صورة <strong>مار جرجس والتنين</strong>، ومفتاح الحياة <strong>عنخ</strong> كصليب ذي عروة."}], "quiz": [{"id": "u5_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٣٤)", "q": "أنشأ الملك بطلميوس الأول معبداً كبيراً للإله سيرابيس في الحي الملكي بالإسكندرية.", "answer": false, "exp": "خطأ! أنشأه في الحي الشعبي (راقودة) وليس الحي الملكي (ص ٢٤)."}, {"id": "u5_q2", "type": "mcq", "source": "أسئلة المقرر (ص ٢٤)", "q": "ما الإله المصري الأصلي الذي اشتق منه بطلميوس الأول صورة الإله الجديد سيرابيس؟", "options": ["آمون رع", "أوزير أبيس", "بتاح", "تحوت"], "answer": 1, "exp": "وجد بطلميوس ضالته في أوزير أبيس؛ فغيّر اسمه إلى سيرابيس وصوّره على هيئة رجل ملتحٍ بدلاً من العجل."}, {"id": "u5_q3", "type": "mcq", "source": "أسئلة المقرر (ص ٢٥)", "q": "تكوّن الثالوث المعبود في العالم الهللينستي وبخاصة في حوض البحر الإيجي من:", "options": ["آمون وموت وخونسو", "سيرابيس وإيزيس وأنوبيس", "جوبيتر وجونو ومينيرفا", "أبوللو وأرتيميس وهرمس"], "answer": 1, "exp": "الثالوث الهللينستي كان: سيرابيس وإيزيس وأنوبيس، وكانت عبادة إيزيس هي الأقوى والأوسع انتشاراً."}, {"id": "u5_q4", "type": "mcq", "source": "أسئلة المقرر (ص ٢٨)", "q": "متى كان يُقام احتفال «سفينة إيزيس» (Navigium Isidis) الذي وصفه أبوليوس؟", "options": ["٥ مارس", "١٥ مارس", "٢١ إبريل", "٥ نوفمبر"], "answer": 0, "exp": "يُقام عيد سفينة إيزيس في ٥ مارس، بينما يُقام احتفال العثور على أوزوريس في شهر نوفمبر."}, {"id": "u5_q5", "type": "mcq", "source": "أسئلة المقرر (ص ٣١)", "q": "أي الأباطرة الرومان يُرجَّح أنه اعترف رسمياً بديانة إيزيس وضمّها لعبادات الدولة مناقضاً سياسة أغسطس وتيبريوس؟", "options": ["نيرون", "كاليجولا", "كلوديوس", "دقلديانوس"], "answer": 1, "exp": "شجع الإمبراطور كاليجولا عبادة إيزيس وسيرابيس وضمهما لقائمة عبادات الدولة، مناقضاً أغسطس وتيبريوس."}, {"id": "u5_q6", "type": "tf", "source": "أسئلة المقرر (ص ٢٤)", "q": "تشير الأدلة الأثرية والنقوش إلى أن عبادة سيرابيس كانت أوسع انتشاراً داخل مصر منها خارجها.", "answer": false, "exp": "خطأ. العكس: كان سيرابيس معروفاً ومنتشراً وذائع الصيت خارج مصر أكثر من عبادته داخل مصر."}, {"id": "u5_q7", "type": "tf", "source": "أسئلة المقرر (ص ٣٢)", "q": "بدأ العصر الذهبي لعبادة إيزيس في روما بارتقاء أسرة فلافيوس (فسبسيان ودوميتيان) العرش.", "answer": true, "exp": "صحيح. في عصر الفلافيين غُمرت عبادة إيزيس بالأفضال، كما ظهرت نقشاً بلقب «إيزيس التي لا تقهر»."}, {"id": "u5_q8", "type": "mcq", "source": "أسئلة المقرر (ص ٣٣)", "q": "في أي جزيرة/مدينة عُثر على بردية نص عقيدة إيزيس التي وصفت نفسها فيها بأنها «فخر النساء»؟", "options": ["إدفو", "سيوة", "إيوس (Ios)", "كانوب"], "answer": 2, "exp": "عُثر على نص عقيدة إيزيس في بردية أُكتشفت في مدينة إيوس (Ios)."}, {"id": "u5_q9", "type": "mcq", "source": "أسئلة المقرر (ص ٢٨)", "q": "بم شبّه الإغريق القدماء الإلهة إيزيس قديماً قبل العصر البطلمي؟", "options": ["بأرتيميس", "بديميتر (Demeter)", "بهيستيا", "بمينيرفا"], "answer": 1, "exp": "شبّهوها قديماً بديميتر، وفي عهد البطالمة بأفروديت وهيرا وأثينا (ص ٢٨)."}, {"id": "u5_q10", "type": "mcq", "source": "أسئلة المقرر (ص ٣٤)", "q": "في أي رمز مسيحي يرى بعض المؤرخين تأثراً بتصوير حورس وهو يذبح الأفعوان «ست»؟", "options": ["العذراء وطفلها", "القديس جورج (مار جرجس) والتنين", "مفتاح عنخ", "الصليب البيزنطي"], "answer": 1, "exp": "إيزيس وحورس ↔ العذراء وطفلها (Mary Lactans)، وحورس وست ↔ مار جرجس والتنين، وعنخ ↔ الصليب ذو العروة (ص ٣٤)."}, {"id": "u5_q11", "type": "tf", "source": "أسئلة المقرر (ص ٢٥)", "q": "لولا عبادة إيزيس القوية والمنتشرة لما دخل الإله سيرابيس عالم البحر المتوسط.", "answer": true, "exp": "صحيح. نص ص ٢٥ صراحةً على ذلك."}]}, {"id": "u6", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٦", "title": "سياسة البطالمة الأوائل — الثاني والثالث والرابع وقرار كانوب", "pages": "ص ٣٥ – ٣٩", "readTime": "٦ دقائق", "summary": "أسباب ضعف الدولة بعد ٢٢١ ق.م، إنجازات بطلميوس الثاني والثالث، النص الكامل لقرار كانوب ٢٣٧ ق.م، وانحلال بطلميوس الرابع ونبوءة تاخوس.", "blocks": [{"type": "heading", "text": "أولاً: الإنجاز البطلمي وعوامل الضعف بعد عام ٢٢١ ق.م"}, {"type": "paragraph", "text": "كان الملوك الثلاثة الأوائل (<strong>بطلميوس الأول، الثاني، الثالث</strong>) الذين حكموا بين <strong>٣٠٥ و٢٢١ ق.م</strong> هم أصحاب الإنجاز الحقيقي للدولة البطلمية. لكن بدءاً من عهد <strong>بطلميوس الرابع فيلوباتور (٢٢١–٢٠٥ ق.م)</strong> بدأت بوادر الضعف والانحلال لثلاثة أسباب رئيسية:"}, {"type": "list", "items": ["<strong>أ) الضعف السياسي داخل البيت الحاكم:</strong> وصول ملوك أطفال إلى العرش وإطلاق يد الأوصياء من الوزراء ورجالات الجيش يتصرفون وفق أهوائهم ومصالحهم.", "<strong>ب) اشتداد طمع القوى الخارجية:</strong> سواء في الأملاك الخارجية أو في مصر نفسها، بدليل <strong>الحروب السورية الخمس</strong> ثم فرض الوصاية الرومانية بدعوى فض النزاع بين الإخوة.", "<strong>ج) كثرة الثورات الوطنية المصرية:</strong> لإحساس المصريين بالظلم وعدم المساواة بالأجانب، لا سيما بعد تأكيد الوجود المصري وانتصاره في <strong>معركة رفح ٢١٧ ق.م</strong>."]}, {"type": "heading", "text": "ثانياً: بطلميوس الثاني والثالث والرابع"}, {"type": "table", "caption": "مقارنة ملوك الفترة (بطلميوس الثاني – الرابع)", "headers": ["الملك", "فترة الحكم", "أبرز السمات والأحداث"], "rows": [["بطلميوس الثاني (فيلادلفوس)", "٢٨٥ – ٢٤٦ ق.م", "سار على سياسة والده، وانغمس في حياة الترف والبذخ والدعة رغم كثرة حروبه في جوف سوريا وبرقة. زوّج ابنته <strong>برنيكي</strong> عام ٢٥٥ ق.م (وفي ص ١٣ القتل ٢٥٣ ق.م) من الملك السيليوكي أنطيوخوس الثاني، وأرسى قواعد <strong>عبادة الملوك البطالمة</strong> لوالده أولاً ثم لأخته وزوجته أرسينوي الثانية."], ["بطلميوس الثالث (يورجتيس الأول)", "٢٤٦ – ٢٢١ ق.م", "كان ملكاً على مصر وبرقة، أعاد للمملكة هيبتها بحملته على سوريا عام ٢٤٦ ق.م لتأديب السيليوكيين لمقتل أخته برنيكي. كان مستنيراً فأضاف <strong>يوماً سادساً لأيام النسئ</strong> المصرية لاكتمال السنة الشمسية (٣٦٥ يوماً وربع). تقرّب من المصريين، ويشهد على ذلك <strong>قرار كانوب ٢٣٧ ق.م</strong>."], ["بطلميوس الرابع (فيلوباتور)", "٢٢١ – ٢٠٥ ق.م", "ملك خامل ضعيف منحل أخلاقياً، كلف بالمجون والعبث في الإسكندرية. كانت بطانته والأوصياء سبباً لثورة عارمة خاصة بعد <strong>معركة رفح ٢١٧ ق.م</strong>. وظهرت في عهده <strong>نبوءة ديموطيقية</strong> منسوبة للملك <strong>تاخوس</strong> تبشر بمخلّص وطني من <strong>أهناسيا (مصر الوسطى)</strong> يحرر مصر من الأجانب والإيونيين (اليونان)."]]}, {"type": "callout", "variant": "warn", "title": "تنبيه أكاديمي مهم (تصحيح خطأ مطبعي بالكتاب ص ٣٨)", "text": "وردت سنوات حكم بطلميوس الرابع في عنوان الفقرة بالكتاب (٢٢١ – ٢٥٠ ق.م) كخطأ مطبعي؛ والصحيح التاريخي كما في ص ٣٥ وبقية المقرر هو <strong>٢٢١ – ٢٠٥ ق.م</strong>."}, {"type": "heading", "text": "ثالثاً: ترجمة نص القرار الكهنوتي المعروف بقرار كانوب (٢٣٧ ق.م)"}, {"type": "quote", "text": "«لقد أعاد الملك وأخته الملكة الإلهان الخيران مجموعة التماثيل المقدسة التي كان قد أخذها الفرس خارج البلاد، وذلك أثناء حملة عسكرية قام بها الملك، وأعاد كل تمثال لمعبده الذي أُخذ منه، ولقد حفظ البلاد في سلام يذود عنها بسلاحه ضد كثير من الأمم والملوك، ولقد أقاما حكومة صالحة بالنسبة لجميع السكان في مصر وللأجانب في الإمبراطورية. وحينما تخلف النيل عن أن يرتفع بالقدر الكافي وشمل اليأس الجميع بسبب ما حدث، فتذكروا الحوادث التي حدثت في عهد بعض الملوك السابقين... شمل الملك والملكة بحمايتهما الجميع، المعابد أو سائر السكان، وأعلنا في عطف كبير تنازلهما عن قدر غير قليل من الضرائب من أجل إنقاذ الحياة، واستوردا القمح للبلاد من سوريا وفينيقيا وقبرص وأماكن أخرى كثيرة بأغلى الأثمان، وهكذا أنقذا أهل مصر»."}], "quiz": [{"id": "u6_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٣٥)", "q": "تولى بطلميوس الثالث عرش الدولة البطلمية من عام ٢٤٦ ق.م إلى عام ٢٢١ ق.م وكان ملكاً على مصر وبرقة.", "answer": true, "exp": "صحيح. حكم بطلميوس الثالث (٢٤٦–٢٢١ ق.م) مصر وبرقة بعد زواجه من برنيكي الثانية أميرة برقة."}, {"id": "u6_q2", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٢٤)", "q": "انتهز بطلميوس سوتير فرصة وفاة الملك السيليوكي أنتيوخوس الثاني وزحف بجيشه إلى سوريا واستولى عليها.", "answer": false, "exp": "خطأ. الذي فعل ذلك هو بطلميوس الثالث يورجتيس الأول وليس بطلميوس الأول سوتير."}, {"id": "u6_q3", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ١٧)", "q": "انتصر الجيش البطلمي في معركة رفح عام ٢١٧ ق.م بمشاركة الفلاحين المصريين على الجيش السلجوقي.", "answer": false, "exp": "خطأ! فخ لفظي شهير: الانتصار كان على الجيش السيليوكي (بقيادة أنتيوخوس الثالث) وليس السلجوقي!"}, {"id": "u6_q4", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥٦)", "q": "استطاع الملك بطلميوس الرابع الانتصار على الملك السيليوكي ........... في معركة رفح عام ٢١٧ ق.م.", "options": ["أنتيوخوس الأول", "أنتيوخوس الثاني", "أنتيوخوس الثالث", "أنتيوخوس الرابع"], "answer": 2, "exp": "انتصر بطلميوس الرابع بفضل مشاركة المصريين في رفح (٢١٧ ق.م) على الملك السيليوكي أنتيوخوس الثالث."}, {"id": "u6_q5", "type": "mcq", "source": "أسئلة المقرر (ص ٣٧)", "q": "من الملك البطلمي الذي أضاف يوماً سادساً لأيام النسئ المصرية لتكتمل أيام السنة الشمسية؟", "options": ["بطلميوس الأول", "بطلميوس الثاني", "بطلميوس الثالث", "بطلميوس الرابع"], "answer": 2, "exp": "أضاف بطلميوس الثالث يورجتيس يوماً سادساً لأيام النسئ كل ٤ سنوات في قرار كانوب عام ٢٣٧ ق.م."}, {"id": "u6_q6", "type": "mcq", "source": "أسئلة المقرر (ص ٣٨–٣٩)", "q": "تبشّر النبوءة الديموطيقية المنسوبة للملك تاخوس في عهد بطلميوس الرابع بخلاص مصر على أيدي وطني من مدينة:", "options": ["طيبة", "منف", "أهناسيا", "سايس"], "answer": 2, "exp": "بشرت النبوءة بخروج بطل وطني من أهناسيا (هيراكليوبوليس بمصر الوسطى) يحرر البلاد من الأجانب والإيونيين."}, {"id": "u6_q7", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ١٠ — مُحوّل)", "q": "من الدول/المناطق التي استورد منها بطلميوس الثالث القمح عند تخلف فيضان النيل وفق قرار كانوب (٢٣٧ ق.م):", "options": ["اليونان وروما", "سوريا وفينيقيا وقبرص", "قرطاجة وليبيا", "النوبة والصومال"], "answer": 1, "exp": "ينص قرار كانوب على استيراد القمح للبلاد من سوريا وفينيقيا وقبرص وأماكن أخرى بأغلى الأثمان."}, {"id": "u6_q8", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٤٥)", "q": "يمتد الفارق الزمني بين قراري المجمع الديني لكهنة مدينة كانوب (٢٣٧ ق.م) وكهنة مدينة ممفيس (١٩٦ ق.م) ما يقرب من:", "options": ["٢٠ عاماً", "٣٠ عاماً", "٤٠ عاماً (٤١ عاماً بالضبط)", "٦٠ عاماً"], "answer": 2, "exp": "٢٣٧ - ١٩٦ = ٤١ عاماً (أي ما يقرب من ٤٠ عاماً)."}, {"id": "u6_q9", "type": "tf", "source": "أسئلة المقرر (ص ٣٧)", "q": "يُعد عهد بطلميوس الثاني فيلادلفوس أقل عهود البطالمة بذخاً وترفاً.", "answer": false, "exp": "خطأ. لم يشهد الحكم البطلمي بأسره حكماً أكثر بذخاً ودعة وترفاً من حكم بطلميوس الثاني (ص ٣٧)."}, {"id": "u6_q10", "type": "mcq", "source": "أسئلة المقرر (ص ٣٧)", "q": "كم كانت الفترة الزمنية التي حقق فيها البطالمة الثلاثة الأوائل (الأول والثاني والثالث) إنجازهم الحقيقي؟", "options": ["٣٣٢ – ٢٨٥ ق.م", "٣٠٥ – ٢٢١ ق.م", "٢٢١ – ٣٠ ق.م", "٢٠٠ – ١٠٠ ق.م"], "answer": 1, "exp": "من ٣٠٥ ق.م وحتى ٢٢١ ق.م (ص ٣٥)."}, {"id": "u6_q11", "type": "tf", "source": "أسئلة المقرر (ص ٣٨)", "q": "خفّض بطلميوس الثالث وزوجته الضرائب واستوردا القمح عندما تخلف فيضان النيل وفق قرار كانوب (٢٣٧ ق.م).", "answer": true, "exp": "صحيح. هذا جزء من نص قرار كانوب الكهنوتي المترجم ص ٣٨."}]}, {"id": "u7", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٧", "title": "المصريون في مواجهة البطالمة — مراحل الثورات الوطنية وأسباب الفشل", "pages": "ص ٣٩ – ٥٤", "readTime": "١١ دقيقة", "summary": "نقد مقولة الترحيب بالإسكندر، طبيعة المجتمع الطبقي، جميع مراحل الثورات (من الصمت للثورة الحقيقية فالشاملة فاستنزاف المحتل)، وأسباب الفشل الخمسة.", "blocks": [{"type": "heading", "text": "أولاً: نقد مقولة «الترحيب بالإسكندر بأذرع مفتوحة» وطبيعة المملكة البطلمية"}, {"type": "paragraph", "text": "تؤكد د. شروق السيد أن المصريين لم يكونوا يوماً أمة بلا نخوة وطنية (بدليل ثورتهم الاجتماعية العارمة في أواخر الأسرة السادسة ضد الوجود الأجنبي الآسيوي). أما ترحيب المصريين بالإسكندر عام ٣٣٢ ق.م فلم يكن استسلاماً للغازي، بل كان <strong>موقفاً تكتيكياً شعبياً ذكياً وحيلة العاجز مؤقتاً</strong> لضمان معاملة حسنة للكهنوت وتفادي بطش الإسكندر."}, {"type": "paragraph", "text": "ومع أن الإسكندر كسب الجولة الأولى سلمياً، فإن خلفاءه وعلى رأسهم بطلميوس الأول حملوا بذور هدم دولتهم منذ البداية؛ لأنهم أبقوها مملكة أجنبية بأيدٍ أجنبية على أرض مصرية:"}, {"type": "list", "items": ["<strong>الأرض:</strong> مصرية ذات كثافة سكانية عالية.", "<strong>الموظفون:</strong> يونانيون في الغالب.", "<strong>اللغة الرسمية:</strong> اليونانية.", "<strong>الجيش:</strong> غالبيته من المرتزقة اليونان بعد أقل من قرن."]}, {"type": "callout", "variant": "gold", "title": "طبقات المجتمع عند تارن والمدن اليونانية الثلاث", "text": "ينقسم المجتمع في القرن الثالث ق.م إلى: (١) <strong>الطبقة العليا:</strong> الموظفون الإداريون الكبار، الكهنوت المصري، الأرستقراطية العسكرية من أصحاب الإقطاعيات والملكيات الخاصة، واليونانيون المقيمون في المدن اليونانية الثلاث فقط: <strong>نوكراتيس، الإسكندرية، بطلمية</strong> (صعيد مصر). (٢) <strong>الطبقة الدنيا:</strong> جموع الفلاحين المصريين كأغلبية كاسحة غير متعلمة."}, {"type": "heading", "text": "ثانياً: التذمر الشعبي المبكر (عهد بطلميوس الثالث)"}, {"type": "paragraph", "text": "رغم أن الانفجار الكبير كان بعد ٢١٦ ق.م، فإن <strong>أولى بوادر الثورة بدأت مبكراً منذ عهد بطلميوس الثالث يورجتيس</strong> بسبب: (أ) إكراه المصريين على الخدمة البحرية، (ب) زيادة إيجارات الأراضي الملكية وهروب الفلاحين، (ج) ازدياد قسوة الحكومة ضد العناصر الوطنية. وقد استغلوا غياب الملك في سوريا فعاد وأخمد التمرد وأصدر العفو عن الضرائب ووزع الملح مجاناً وأعاد التماثيل للمعابد (وانظر قرار كانوب ٢٣٧ ق.م)."}, {"type": "heading", "text": "ثالثاً: مراحل الثورات الوطنية المصرية ضد المحتل البطلمي"}, {"type": "table", "caption": "المقارنة الكاملة بين مراحل النضال المصري ضد البطالمة (موضع أسئلة الامتحانات باستمرار)", "headers": ["المرحلة", "الفترة والزعامة", "الأحداث والمظاهر الرئيسية"], "rows": [["المرحلة الأولى: الصمت والترقب (مواجهة غير مباشرة)", "٣٢٣ ق.م حتى أواخر القرن ٣ ق.م (~٢٠٧ ق.م)", "مواجهة بسلاح الدين والموروث الإيماني عن طريق الكهنوت، وتسريب الإشاعات و<strong>النبوءات الديموطيقية</strong> التي تبشر ببطل وطني من أهناسيا يحرر مصر من الإيونيين."], ["المرحلة الثانية: الثورة الحقيقية والاستقلال", "٢٠٧/٢٠٦ – ١٨٦ ق.م (~٢٠ عاماً)<br>الزعيمان: <strong>أرماخيس</strong> (حارونوفريس) و<strong>أنخماخيس/أنخماميس</strong> (خاؤونفريس) في طيبة", "انبعاث الروح القومية بعد <strong>معركة رفح ٢١٧ ق.م</strong>. استقل إقليم طيبة تماماً، وأُرّخت الوثائق بسنوات حكمهما، واختفت وثائق الضرائب البطلمية، وتوقف البناء في <strong>معبد حورس بإدفو</strong>. امتدت شمالاً حتى <strong>أبيدوس</strong> (نقش معبد ممنون). وانتهت ١٨٦ ق.م بالقبض على أنخماخيس والتنكيل بالثوار في الصعيد والدلتا."], ["المرحلة الثالثة: الثورة الشاملة", "١٦٥/١٦٤ ق.م<br>الزعيم: <strong>ديونيسيوس بيتوسيرابيس</strong> («صديق الملك» في البلاط، مصري صعيدي)", "جاءت بعد خراب غزوتي <strong>أنتيوخوس الرابع (١٦٩ و١٦٨ ق.م)</strong> وأسر بطلميوس السادس فيلوميتور والضرائب والخدمات الإجبارية. سبقها صعود <strong>باوس</strong> المصري حاكماً لإقليم طيبة. نفّذ ديونيسيوس خطة من ٤ خطوات: (أ) مساندة شعب الإسكندرية ضد فيلوميتور، (ب) ادعاء كاذب بأن فيلوميتور تآمر معه لقتل أخيه الصغير، (ج) الفرار للفرع الكانوبي ثم الصعيد بعد هزيمة أتباعه، (د) التحصن في <strong>بانوبوليس (أخميم)</strong> وإيقاع خسائر بالبطالمة حتى حاصرها فيلوميتور وأسقطها."], ["مرحلة استنزاف المحتل (المقاومة السلبية)", "طوال العصر البطلمي (ظهرت بردياً منذ فيلادلفوس)", "(١) التوقف عن العمل، (٢) الاعتصام في المعابد وإعمال <strong>حق اللجوء</strong>، (٣) هجرة المزارع والمصانع والهروب بعيداً عن السلطات (شكوى حراس الجسور، وهروب <strong>٣٧ شخصاً</strong> دفعة واحدة من الأعمال الإلزامية في عهد يوارجتيس الأول)."]]}, {"type": "heading", "text": "رابعاً: سياسة التودد والمهادنة البطلمية بعد عام ٢٠٠ ق.م وظروفها"}, {"type": "paragraph", "text": "انتهج البطالمة رغماً عنهم سياسة التقرب إلى المصريين لتهدئة الغضب الشعبي؛ بسبب صغر سن الملك (بطلميوس الخامس إبيفانيس) وفساد الأوصياء، خراب أراضي الصعيد ونقص واردات النوبة والصومال، هزيمة الجيش البطلمي أمام أنتيوخوس الثالث في <strong>بانيون عام ٢٠٠ ق.م</strong> وضياع الأملاك الخارجية، وانتصارات روما المتلاحقة (<strong>زاما ٢٠٢ ق.م</strong> ضد هانيبال، <strong>كينوس كيفالي ١٩٧ ق.م</strong> ضد فيليب الخامس المقدوني، <strong>ماجنيسيا ١٨٩ ق.م</strong> ضد أنتيوخوس الثالث ومعاهدة ١٨٨ ق.م)، واستمرار ثورة الصعيد حتى ١٨٦ ق.م. وتمثلت المهادنة في <strong>ثمانية مظاهر</strong>:"}, {"type": "list", "ordered": true, "items": ["التوقف عن إعطاء <strong>إقطاعيات كبيرة</strong> للمسؤولين اليونان.", "زيادة أعداد المعابد المانحة لـ <strong>حق اللجوء</strong> وتجديد صلاحية الأقدم.", "منح المحاربين المصريين إقطاعيات مثل اليونان (وإن كانت أصغر نسبياً).", "مساواة فئة المحاربين المصريين بالجنود اليونان.", "حدوث تزاوج واختلاط في الأنساب (ظهور أسماء يونانية ومصرية داخل الأسرة الواحدة).", "تعلّم بعض اليونانيين اللغة المصرية والاعتقاد في آلهتها وتبني العادات وحتى التحنيط.", "إصدار <strong>العفو العام</strong> عن الثوار والجنود المصريين وإلغاء بعض الضرائب وفك أسر المسجونين والسماح بعودة الفلاحين الهاربين (مرسوم ١٩٦ ق.م).", "تنصيب الملك الطفل على الطريقة الفرعونية في <strong>ممفيس</strong> واعتبارها مقراً ملكياً ثانياً."]}, {"type": "callout", "variant": "warn", "title": "تنبيه امتحاني (مرسوم ١٩٦ ق.م)", "text": "في الكتاب ص ٥٠ وردت عبارة «قرار كانوب عام ١٩٦ ق.م» خطأ مطبعياً بدلاً من <strong>قرار ممفيس (حجر رشيد) عام ١٩٦ ق.م</strong> في عهد بطلميوس الخامس إبيفانيس (والفارق بين كانوب ٢٣٧ ق.م وممفيس ١٩٦ ق.م هو ٤١ عاماً)."}, {"type": "heading", "text": "خامساً: أسباب فشل الثورات المصرية ضد البطالمة (٥ أسباب)"}, {"type": "list", "ordered": true, "items": ["عدم اتحاد المصريين أنفسهم مع أو ضد الحاكم المحتل ورموز سلطته الحكومية.", "مكر البطالمة في إذكاء العداء القديم بين كهنة آمون (في طيبة) وبقية كهنة مصر (في الدلتا وغيرها).", "شراء البطالمة لذمم بعض المتأغرقين من المصريين ضد بني وطنهم حتى وصل الأمر لتكوين جماعة باسم <strong>«باسيليتاي»</strong> في أسوان منذ أواخر القرن الثاني ق.م.", "نقص الأموال والمعدات الحربية اللازمة لمجابهة الجيش البطلمي وقواته المرتزقة.", "ارتكاب أعمال سلب ونهب خلال الثورات باسم الوطنيين، مما استفز الأهالي فقاوموهم وتظلموا منهم وأجهزوا على الثورات بأيدي المصريين أنفسهم."]}], "quiz": [{"id": "u7_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ١٩)", "q": "بدأ المصريون ثوراتهم ضد المحتل البطلمي مبكراً وذلك منذ فترة حكم الملك بطلميوس الثالث.", "answer": true, "exp": "صحيح. وفق الكتاب (ص ٤٢)، بدأت بوادر الثورة الأولى منذ عهد بطلميوس الثالث يورجتيس بسبب الخدمة البحرية وزيادة الإيجارات والقسوة."}, {"id": "u7_q2", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ١٨)", "q": "توقفت الإدارة البطلمية عن منح مساحات صغيرة من الأراضي للمسؤولين اليونانيين في مصر بعد عام ٢٠٧ ق.م.", "answer": false, "exp": "خطأ. توقفت عن إعطاء إقطاعيات كبيرة للمسؤولين اليونان، ومنحت المحاربين المصريين إقطاعيات صغيرة (ص ٤٧)."}, {"id": "u7_q3", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٣٦)", "q": "قاد الزعيمان أرماخيس وأنخماخيس الثورة التي اندلعت في ........... ضد المحتل البطلمي عام ٢٠٧/٢٠٦ ق.م.", "options": ["بانوبوليس", "طيبة", "أبيدوس", "الإسكندرية"], "answer": 1, "exp": "استقلا بإقليم طيبة قرابة ٢٠ عاماً (٢٠٧/٢٠٦–١٨٦ ق.م) وتوقف العمل في معبد إدفو."}, {"id": "u7_q4", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٤٢)", "q": "اتخذ ديونيسيوس بيتوسيرابيس من مدينة ........... مركزاً للمقاومة ضد الاحتلال البطلمي عام ١٦٥/١٦٤ ق.م.", "options": ["الزمار", "البدرشين", "الفيوم", "أخميم (بانوبوليس)"], "answer": 3, "exp": "بانوبوليس هي أخميم الحالية، وحاصرها فيلوميتور وأسقطها."}, {"id": "u7_q5", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٤٣)", "q": "وصل القائد باوس ذو الأصل ........... لمنصب كبير في الجيش البطلمي بعد معركة رفح عام ٢١٧ ق.م.", "options": ["الليبي", "الإغريقي", "المصري", "السيليوكي"], "answer": 2, "exp": "باوس قائد مصري وصل على رأس جيش مصري وأصبح حاكماً محلياً لإقليم طيبة."}, {"id": "u7_q6", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٤٤)", "q": "أصدر الملك بطلميوس ........... قراراً للعفو عام ١٩٦ ق.م عفي فيه عن كل الثوار والجنود المصريين المشاركين في الثورات.", "options": ["فيلوميتور", "أبيون", "فيلوباتور", "إبيفانيس"], "answer": 3, "exp": "بطلميوس الخامس إبيفانيس هو الذي أصدر مرسوم العفو العام عام ١٩٦ ق.م (مرسوم ممفيس/حجر رشيد)."}, {"id": "u7_q7", "type": "mcq", "source": "أسئلة المقرر (ص ٥٤)", "q": "ما اسم الجماعة التي كوّنها المتأغرقون من المصريين في أسوان لصالح البطالمة أواخر القرن الثاني ق.م؟", "options": ["باسيليتاي", "إكسجيتيس", "إثنارخوس", "سيرابيست"], "answer": 0, "exp": "جماعة «باسيليتاي» في أسوان (ص ٥٤) دليل على شراء البطالمة لذمم بعض المتأغرقين."}, {"id": "u7_q8", "type": "mcq", "source": "أسئلة المقرر (ص ٤٩)", "q": "في أي معركة هزمت روما الملك السيليوكي أنتيوخوس الثالث عام ١٨٩ ق.م؟", "options": ["زاما", "كينوس كيفالي", "ماجنيسيا", "بانيون"], "answer": 2, "exp": "زاما ٢٠٢ ق.م ضد هانيبال، كينوس كيفالي ١٩٧ ق.م ضد فيليب الخامس، وماجنيسيا ١٨٩ ق.م ضد أنتيوخوس الثالث."}, {"id": "u7_q9", "type": "mcq", "source": "أسئلة المقرر (ص ٥٤)", "q": "كم شخصاً فرّوا دفعة واحدة من الأعمال الإلزامية في إقامة الجسور خلال عهد الملك يوارجتيس الأول؟", "options": ["١٢ شخصاً", "٢٥ شخصاً", "٣٧ شخصاً", "١٠٠ شخص"], "answer": 2, "exp": "ذكرت البرديات فرار ٣٧ شخصاً من المكرهين على الأعمال الإلزامية في الجسور دفعة واحدة في زمن يوارجتيس الأول."}, {"id": "u7_q10", "type": "tf", "source": "أسئلة المقرر (ص ٥٠)", "q": "توقف بناء معبد حورس في إدفو بسبب احتماء الثوار داخله إعمالاً لحق اللجوء أثناء ثورة الصعيد.", "answer": true, "exp": "صحيح. توقفت أعمال البناء في معبد حورس بإدفو أثناء ثورة ٢٠٧/٢٠٦ ق.م نتيجة احتماء الثوار داخله واضطرابات إقليم طيبة."}, {"id": "u7_q11", "type": "mcq", "source": "أسئلة المقرر (ص ٤٢)", "q": "كم عدد المدن اليونانية الحرة التي كان يقيم بها اليونانيون داخل مصر في العصر البطلمي؟", "options": ["مدينة واحدة", "مدينتان", "ثلاث مدن", "سبع مدن"], "answer": 2, "exp": "ثلاث مدن فقط: نوكراتيس، الإسكندرية، وبطلمية (ص ٤٢)."}, {"id": "u7_q12", "type": "tf", "source": "أسئلة المقرر (ص ٤٨)", "q": "شهدت المرحلة الثانية من الثورات المصرية (٢٠٧–١٨٦ ق.م) امتداد الثورة شمالاً حتى أبيدوس.", "answer": true, "exp": "صحيح. استناداً لنقش على حائط معبد ممنون (ص ٤٩)."}, {"id": "u7_q13", "type": "mcq", "source": "أسئلة المقرر (ص ٤٧)", "q": "الاسم المصري القديم للزعيمين اليونانيين «أرماخيس وأنخماخيس» هو:", "options": ["باوس وديونيسيوس", "حارونوفريس وخاؤونفريس", "تاخوس وأبسماتيك", "أوزير وأبيس"], "answer": 1, "exp": "حارونوفريس = أرماخيس، خاؤونفريس = أنخماخيس/أنخماميس (ص ٤٧)."}]}, {"id": "u8", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٨", "title": "قضايا تاريخية خلافية — مصير مكتبة الإسكندرية", "pages": "ص ٥٥ – ٦٠", "readTime": "٦ دقائق", "summary": "سؤال د. مصطفى العبادي المركب، الاتجاهات الثلاثة، حريق قيصر ٤٨ ق.م، شهادات سترابون وسينيكا وبلوتارخوس وأولوس جيليوس وديون كاسيوس وأميانوس والقرن الخامس، وكوارث القرن الثالث الميلادي.", "blocks": [{"type": "heading", "text": "أولاً: أبعاد المشكلة والاتجاهات الثلاثة"}, {"type": "paragraph", "text": "تُعد مكتبة الإسكندرية ومجمعها العلمي الشامل (<strong>الموسيون</strong>) المكتبة القديمة الوحيدة التي لا يزال العلماء يختلفون حول مصيرها. ويحدد د. مصطفى العبادي المشكلة في سؤال مركّب: «<em>هل دُمرت أو أُحرقت، ومن الذي دمرها أو أحرقها؟ أم أنها لم تُدمَّر ولم تُحرق، وإنما بليت كما تبلى الثياب من الاستعمال؟</em>». وقد ميّز ثلاثة اتجاهات:"}, {"type": "list", "ordered": true, "items": ["<strong>الاتجاه الأول:</strong> يتهم الفاتحين العرب بحرق المكتبة عند فتح مدينة الإسكندرية.", "<strong>الاتجاه الثاني:</strong> يبرّئ الفاتحين العرب ويكذّب تلك الفرية ويلقي باللوم على آخرين قبلهم.", "<strong>الاتجاه الثالث:</strong> يلقي باللائمة على الزمان، وأن الكتب كانت قد بليت بدون فعل فاعل أو تخريب متعمد."]}, {"type": "heading", "text": "ثانياً: الكارثة الأولى — حريق الإسكندرية عام ٤٨ ق.م (شهادات المصادر القديمة)"}, {"type": "table", "caption": "شهادات المؤرخين القدماء حول حريق يوليوس قيصر عام ٤٨ ق.م", "headers": ["المؤرخ / المصدر", "العصر", "مضمون الشهادة ودلالتها"], "rows": [["يوليوس قيصر (حولياته)", "القرن ١ ق.م (معاصر)", "اعترف بحرق السفن الملكية وسائر السفن التي في الترسانة البحرية أثناء معركة الميناء."], ["سترابون", "بعد الحريق بنحو ٢٠ عاماً", "وصف الموسيون تفصيلاً لكنه <strong>لم يذكر شيئاً عن حريق المكتبة</strong>؛ ويفسر د. العبادي صمته بأنه تحرج من ذكر ما لم يذكره قيصر نفسه حتى لا يغضب أغسطس وريثه وخليفته."], ["سينيكا", "منتصف القرن ١ الميلادي", "اعترف صراحةً بحدوث الحريق."], ["بلوتارخوس", "نهاية القرن ١ / مطلع ٢ م", "قال إن قيصر اضطر لدرء الخطر بالحريق، فانتشرت النار من الترسانة البحرية و<strong>دمرت المكتبة الكبرى</strong>."], ["أولوس جيليوس", "القرن ٢ الميلادي", "برّأ قيصر من التعمد؛ فقال إن الكتب احترقت «عن غير قصد» وحدث عرضاً بواسطة <strong>جنود الاحتياطي</strong>."], ["ديون كاسيوس", "أواخر ٢ / مطلع ٣ م", "ميّع الوقائع (كمسؤول روماني) وقال إن مخازن الغلال والكتب الكثيرة العظيمة احترقت."], ["أميانوس مارسيلينوس", "القرن ٤ <strong>الميلادي</strong>", "أكد أن مكتبة لا تقدر بثمن ضمت <strong>٧٠٠,٠٠٠ كتاب</strong> قد احترقت بالنار في حرب الإسكندرية زمن الدكتاتور قيصر."], ["أوروسيوس (مؤرخ القرن ٥ م)", "القرن ٥ الميلادي", "ذكر أن الحريق أتى على <strong>٤٠٠,٠٠٠ كتاب</strong> كانت مودعة في بناء قريب من الميناء (سقط اسمه عند الطباعة ص ٥٨)."]]}, {"type": "heading", "text": "ثالثاً: الحقائق التاريخية الأربع وكوارث القرن الثالث الميلادي"}, {"type": "list", "ordered": true, "items": ["شبّ حريق في ميناء الإسكندرية عام <strong>٤٨ ق.م</strong> وأتى على كتب كثيرة كانت قريبة من الميناء.", "وُجدت <strong>مكتبة صغرى</strong> في الحي الوطني المصري بمنطقة <strong>السيرابيوم</strong> زادت أهميتها بعد حريق المكتبة الكبرى (الموسيون) عام ٤٨ ق.م.", "لا يزال موقع المكتبة ومبنى الموسيون <strong>غير مؤكد</strong> على خريطة الحي الملكي البطلمي في الإسكندرية القديمة.", "تعرّضت الإسكندرية خلال القرن الثالث الميلادي لكوارث أجهزت على ما بقي من كتب ومكانة علمية، ومنها: (أ) محاربة <strong>كاراكلا</strong> لأهل الإسكندرية وقتل شبابها وعلمائها مطلع القرن ٣ م، (ب) تدمير الحي الملكي عام <strong>٢٦٥ م</strong> نتيجة اضطهاد المسيحيين، (ج) تدميره للمرة الثانية بأمر الإمبراطور <strong>أوريليانوس</strong> مما أسفر عن القضاء على الموسيون، (د) الاضطهاد الأكبر للمسيحيين عام <strong>٢٩٦ م</strong> (إبان ثورة الإسكندرية) على يد <strong>دقلديانوس</strong>. وبذلك لم تكن هناك مكتبة منذ أواخر القرن ٣ م حتى يحرقها العرب بعد ذلك بنحو ثلاثة قرون ونصف!"]}, {"type": "callout", "variant": "warn", "title": "تصحيح خطأ مطبعي بالكتاب (ص ٥٩)", "text": "كُتب في الكتاب ص ٥٩ «عام ٢٦٥ ق.م» والمقصود تاريخياً (وكما في امتحان يناير ٢٠٢٢ س ٤) هو <strong>٢٦٥ ميلادية (م)</strong> زمن اضطهاد المسيحيين."}], "quiz": [{"id": "u8_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٤)", "q": "تم تدمير الحي الملكي في الإسكندرية لأول مرة عام ٢٦٥ م أثناء تعرض المسيحيين للاضطهاد من قبل الأباطرة الرومان.", "answer": true, "exp": "صحيح (مع التنويه أن الكتاب ص ٥٩ طبعها خطأً ق.م، والصحيح ميلادية م زمن الإمبراطور غالينوس واضطهاد المسيحيين)."}, {"id": "u8_q2", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٢٩)", "q": "أكد المؤرخ أميانوس من القرن الرابع ق.م على أن حريق مكتبة الإسكندرية تم أثناء حرب قيصر ضد بطلميوس الثالث عشر.", "answer": false, "exp": "خطأ! فخ دقيق جداً: أميانوس من القرن الرابع الميلادي (م) وليس قبل الميلاد (ق.م)!"}, {"id": "u8_q3", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٢)", "q": "أصدر الإمبراطور ثيوفيلوس قراراً بتدمير المعابد الوثنية عام ٣٩١ م ومنها معبد السيرابيوم.", "answer": false, "exp": "خطأ! الذي أصدر القرار هو الإمبراطور ثيودوسيوس الأول عام ٣٩١ م، أما ثيوفيلوس فكان بطريرك الإسكندرية الذي نفّذ القرار على معبد السيرابيوم."}, {"id": "u8_q4", "type": "mcq", "source": "أسئلة المقرر (ص ٥٨)", "q": "كم قدر المؤرخ أميانوس مارسيلينوس (القرن ٤ م) عدد الكتب التي احترقت في حرب الإسكندرية؟", "options": ["١٠٠,٠٠٠ كتاب", "٤٠٠,٠٠٠ كتاب", "٧٠٠,٠٠٠ كتاب", "مليون كتاب"], "answer": 2, "exp": "قدرها أميانوس بـ ٧٠٠,٠٠٠ كتاب، بينما قدرها مؤرخ القرن الخامس (أوروسيوس) بـ ٤٠٠,٠٠٠ كتاب."}, {"id": "u8_q5", "type": "mcq", "source": "أسئلة المقرر (ص ٥٦)", "q": "من المؤرخ الذي زار الإسكندرية بعد الحريق بـ ٢٠ عاماً ووصف الموسيون تفصيلاً لكنه التزم الصمت عن حريق المكتبة تحرجاً من أغسطس؟", "options": ["سينيكا", "سترابون", "بلوتارخوس", "ديون كاسيوس"], "answer": 1, "exp": "سترابون لم يذكر حريق المكتبة، ورأى د. العبادي أن صمته تحرجاً من ذكر ما أغفله قيصر نفسه وإغضاب أغسطس."}, {"id": "u8_q6", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥٢)", "q": "تولى ........... رئاسة دار العلم ومكتبة الإسكندرية بعد ديمتريوس الفاليري (أو أوائل رؤسائها).", "options": ["أبوللونيوس الرودسي", "إراتوستينس", "أبوللونيوس الكريتي", "كاليماخوس"], "answer": 0, "exp": "في خيارات امتحان يناير ٢٠٢٢: أبوللونيوس الرودسي (مع العلم تاريخياً أن زينودوتوس خلف ديمتريوس الفاليري ثم تلاه أبوللونيوس الرودسي ثم إراتوستينس)."}, {"id": "u8_q7", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٢٨)", "q": "أمر الأمراء البطالمة علماء الإسكندرية بالاهتمام بالدراسات الجغرافية فتوصل أحدهم لنظرية دوران الأرض حول الشمس.", "answer": false, "exp": "خطأ. نظرية مركزية الشمس ودوران الأرض حولها توصل إليها عالم الفلك أريستارخوس الساموسي، أما الجغرافيا فقاس إراتوستينس محيط الأرض."}, {"id": "u8_q8", "type": "mcq", "source": "أسئلة المقرر (ص ٥٩)", "q": "أي إمبراطور روماني دمّر الحي الملكي للمرة الثانية وقضى على الموسيون؟", "options": ["كاليجولا", "كاراكلا", "أوريليانوس", "أغسطس"], "answer": 2, "exp": "أمر الإمبراطور أوريليانوس بتدمير الحي الملكي للمرة الثانية مما أنهى وجود الموسيون."}, {"id": "u8_q9", "type": "mcq", "source": "أسئلة المقرر (ص ٥٨)", "q": "كم قدر مؤرخ القرن الخامس الميلادي (أوروسيوس) عدد الكتب التي احترقت في مخزن قريب من الميناء؟", "options": ["٧٠٠,٠٠٠ كتاب", "٤٠٠,٠٠٠ كتاب", "٢٠٠,٠٠٠ كتاب", "٥٠,٠٠٠ كتاب"], "answer": 1, "exp": "أميانوس (القرن ٤ م): ٧٠٠,٠٠٠ كتاب؛ مؤرخ القرن ٥ م (أوروسيوس): ٤٠٠,٠٠٠ كتاب."}, {"id": "u8_q10", "type": "mcq", "source": "أسئلة المقرر (ص ٥٧)", "q": "من الكاتب الروماني في القرن الثاني الميلادي الذي برّأ قيصر قائلاً إن الحريق وقع عرضاً بواسطة جنود الاحتياطي؟", "options": ["سينيكا", "بلوتارخوس", "أولوس جيليوس", "سترابون"], "answer": 2, "exp": "أولوس جيليوس (ص ٥٧)."}, {"id": "u8_q11", "type": "tf", "source": "أسئلة المقرر (ص ٥٩)", "q": "لا يزال الموقع الدقيق لمكتبة الإسكندرية الكبرى ومبنى الموسيون غير مؤكد على خريطة الحي الملكي.", "answer": true, "exp": "صحيح. أحد الحقائق التاريخية الأربع (ص ٥٩)."}]}, {"id": "u9", "part": "الباب الأول: الفصل الأول — العصر الهلينستي ومصر البطلمية", "number": "٠٩", "title": "كليوباترا السابعة، معركة أكتيوم، وبداية حكم أغسطس", "pages": "ص ٦٠ – ٨٢", "readTime": "٩ دقائق", "summary": "كليوباترا وقيصر في روما، اغتيال قيصر (٤٤ ق.م)، أنطونيوس وأكتيوم (٢ سبتمبر ٣١ ق.م)، عملة التمساح، النظام الرئاسي لأغسطس، وسياسته الدينية والسياسية تجاه مصر وروما.", "blocks": [{"type": "heading", "text": "أولاً: كليوباترا السابعة ويوليوس قيصر وماركوس أنطونيوس"}, {"type": "list", "items": ["<strong>النشأة وتولي العرش:</strong> كليوباترا السابعة ابنة بطلميوس الثاني عشر (الزمار)، حكمت من <strong>٥١ إلى ٣٠ ق.م</strong>. أُعلنت ملكة مع أخيها، ثم نُفيت؛ وبعد هزيمة <strong>بومبي</strong> في معركة <strong>فارسالوس</strong> وهربه إلى بطلميوس الثالث عشر في الإسكندرية ومقتله، استدعاها <strong>يوليوس قيصر</strong> من المنفى وجعلها ملكة مع أخيها الصغير <strong>بطلميوس الرابع عشر (١٢ عاماً)</strong>.", "<strong>إقامة كليوباترا في روما (عامان):</strong> حضرت بدعوة قيصر مع ابنها <strong>قيصرون</strong> وزوجها/أخيها. تعرضت لدعاية مسمومة من <strong>شيشرون</strong> وهجاء <strong>هورتيوس</strong> («الملكة المجنونة / الوحش المميت»). وشهدت اغتيال قيصر في <strong>١٥ مارس ٤٤ ق.م</strong> على يد <strong>بروتوس وكاسيوس</strong> في مجلس الشيوخ فعادت إلى الإسكندرية.", "<strong>كليوباترا وماركوس أنطونيوس:</strong> دعاها أنطونيوس للقائه في <strong>أفيسوس</strong> (وطبقاً لبعض الروايات طرسوس)، فأسرته بأنوثتها وعقلها اللماح. تزوج أوكتافيا أخت أوكتافيوس عام <strong>٤٠ ق.م</strong> ثم طلقها ليرتبط بكليوباترا، ووسّع مملكتها بمنحها <strong>قورينة وقبرص وسهل كيليسيري</strong>، وقسّم الممالك الشرقية على كليوباترا وأبنائها وجعل قيصرون وريثاً لقيصر.", "<strong>معركة أكتيوم (٢ سبتمبر ٣١ ق.م):</strong> شن أوكتافيوس حملة تشهير قومية وأعلن الحرب على ملكة مصر، وجهز <strong>٣٠٠ سفينة</strong>. فرت كليوباترا أثناء القتال ولحق بها أنطونيوس، فانتصر أوكتافيوس. ولما وصل لأنطونيوس خبر كاذب بانتحارها انتحر، ثم آثرت كليوباترا الانتحار على أن تُساق أسيرة في موكب نصره عام <strong>٣٠ ق.م</strong>.", "<strong>الاحتفاء بفتح مصر:</strong> سكّ أوكتافيوس عملة عليها تمساح وعبارة <strong>Aegypto Capta</strong> («مصر أُسرت»)، وكتب في نقش إنجازاته (<em>Res Gestae Divi Augusti</em> فقرة ٢٧): «ضممت مصر إلى ممتلكات الشعب الروماني». ودخل روما منتصراً عام <strong>٢٩ ق.م</strong> متصوراً «منقذاً لروما» من خطر تمشرقها."]}, {"type": "heading", "text": "ثانياً: النظام الدستوري والسياسي لأغسطس (٢٧ ق.م – ١٤ م)"}, {"type": "list", "items": ["<strong>الائتلاف الثلاثي الثاني وحرق الوثائق (٣٦ ق.م):</strong> انفصل أوكتافيوس عن أنطونيوس وليبيدوس عام ٣٦ ق.م، وأحرق وثائق أعمالهم معلناً استعادة الجمهورية لبدء صفحة جديدة دون محاسبة على الماضي.", "<strong>لقب أغسطس (١٦ يناير ٢٧ ق.م):</strong> قام بمسرحية التنازل عن مناصبه، فرفض السناتو وتوسّل إليه بالبقاء ومنحه لقب <strong>«أغسطس» (رفيع القدر / من اللاتينية Augere أي «يزيد»)</strong>، وحصلت زوجته ليفيا على لقب <strong>أوغسطا (Augusta)</strong>. كما جعل لفظ «إمبراطور» اسمه الأول منذ عام ٤٠ ق.م بدلاً من جايوس.", "<strong>النظام الرئاسي (Principate):</strong> احتفظ بمظهر الجمهورية (المجالس والانتخابات) لكنه أقام سلطة مطلقة حقيقية خارج هيكلها تحت لقب <strong>«المواطن الأول» (Princeps Civitatis)</strong>؛ مستعيناً بنظام بيروقراطي هرمي مستوحى جزئياً من مصر الهللينستية. ولم يعلن صراحة أنه سيد الرومان (Dominus)."]}, {"type": "heading", "text": "ثالثاً: سياسة أغسطس الدينية وتقييم كليوباترا"}, {"type": "list", "items": ["<strong>تأثره بالشاعر فرجيل (٢٩ ق.م):</strong> الذي دعا الآلهة ألا تحرم «هذا الرجل الشاب» من إنقاذ العالم الروماني.", "<strong>موقفه المعادي للآلهة المصرية والإسكندرية:</strong> صدر قرار عام <strong>٢٨ ق.م</strong> بتحريم عبادة الآلهة المصرية داخل العاصمة روما، وتبعه قرار السناتو عام <strong>١٩ ق.م</strong> بتحريمها في إيطاليا. أسس <strong>نيكوبوليس (مدينة النصر)</strong> قرب الرمل كرهاً للإسكندرية، ومنع الرومان من الطبقات الحاكمة من دخول مصر دون إذنه بحجة الخوف من الطقوس العربيدة (والحقيقة اقتصادية للتحكم في قمح مصر وسياسية لمنع الاستقلال بها).", "<strong>إحياء الدين الروماني القديم:</strong> رمّم <strong>٨٢ معبداً</strong> وبنى أكثر من <strong>١٣ معبداً</strong> (مثل معبد أبوللو على البلاتين، معبد يوليوس الإلهي، مارس المنتقم، جوبيتر الكابيتولي). أعاد بعث ربة الفلاحين <strong>Dea Dia</strong> والإله <strong>يانوس</strong>، وشغل منصب رئيس طائفة الكهنة، وأقام <strong>مذبح السلام الأغسطي (Ara Pacis Augustae)</strong> الذي صوّر الأرض الأم (Terra Mater).", "<strong>حملات وتشريعات:</strong> حملة تفتيشية بالشرق (<strong>٢٣–١٩ ق.م</strong>) وبرنامج تشريع اجتماعي (<strong>١٧ ق.م</strong>). توفي عام <strong>١٤ م في نولا</strong> (بنفس منزل وغرفة وسرير أبيه!) وأُعلن تأليهه بعد شهادة السناتور <strong>نيوميريكوس أتيكيوس</strong> بأنه رأى روحه تصعد للسماء.", "<strong>خاتمة عن كليوباترا:</strong> لم تكن فائقة الجمال كما تؤكد عملاتها، بل كان سحرها في صفاء ذهنها وذلاقة لسانها وإتقانها <strong>سبع لغات</strong>. وقد أنصفها <strong>د. إبراهيم نصحي</strong> مؤكداً أنها «كانت أسمى وأجلّ مما صوّرها خصومها» رغم سعيها للمجد الشخصي أكثر من سعادة الشعب."]}], "quiz": [{"id": "u9_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٧)", "q": "بعد هزيمة بومبي في معركة فارسالوس (فارساروس) توجه إلى معسكر الملك بطلميوس الثالث عشر في الإسكندرية.", "answer": true, "exp": "صحيح. فرّ بومبي إلى مصر عام ٤٨ ق.م عقب هزيمته أمام قيصر في فارسالوس، فقُتل بمكيدة رجال بطلميوس الـ ١٣."}, {"id": "u9_q2", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ٨)", "q": "انتهت الحرب الأهلية في روما باغتيال كراسوس عام ٤١ ق.م.", "answer": false, "exp": "خطأ. قُتل كراسوس عام ٥٣ ق.م، واغتيل قيصر عام ٤٤ ق.م، وانتهت الحرب الأهلية بانتصار أوكتافيوس في أكتيوم عام ٣١ ق.م."}, {"id": "u9_q3", "type": "tf", "source": "امتحان ديسمبر ٢٠١٤ (مُحوّل من صحّح العبارة)", "q": "تولت كليوباترا الأولى عرش مصر من ٥٥ ق.م إلى ٣٢ ق.م بعد وفاة والدها بطلميوس الثالث.", "answer": false, "exp": "خطأ. كليوباترا السابعة هي التي حكمت من ٥١ ق.م إلى ٣٠ ق.م بعد وفاة والدها بطلميوس الثاني عشر (الزمار)."}, {"id": "u9_q4", "type": "mcq", "source": "أسئلة المقرر (ص ٦٣)", "q": "متى وقعت معركة أكتيوم الفاصلة بين أوكتافيوس وأنطونيوس وكليوباترا؟", "options": ["١٥ مارس ٤٤ ق.م", "٢ سبتمبر ٣١ ق.م", "١٦ يناير ٢٧ ق.م", "١٤ ميلادية"], "answer": 1, "exp": "وقعت أكتيوم يوم ٢ سبتمبر ٣١ ق.م، وضم أوكتافيوس مصر رسمياً عام ٣٠ ق.م."}, {"id": "u9_q5", "type": "mcq", "source": "أسئلة المقرر (ص ٦٤)", "q": "ما الرسم والعبارة اللذان أمر أوكتافيوس بسكهما على العملة التذكارية احتفاءً بفتح مصر؟", "options": ["أسد — Roma Victrix", "تمساح — Aegypto Capta", "نسر — Pax Romana", "ثعبان — Cleopatra Regina"], "answer": 1, "exp": "سكّ عملة عليها التمساح (رمز النيل) وعبارة Aegypto Capta."}, {"id": "u9_q6", "type": "mcq", "source": "أسئلة المقرر (ص ٦٨ و٧٣)", "q": "يعني أصل الكلمة اللاتينية (Augere) التي اشتُق منها لقب «أغسطس» في ١٦ يناير ٢٧ ق.م:", "options": ["يُنقذ", "يحارب", "يزيد (رفيع القدر)", "يحكم"], "answer": 2, "exp": "معنى Augere باللاتينية «يزيد»، ومنحه السناتو إياه في ١٦ يناير ٢٧ ق.م."}, {"id": "u9_q7", "type": "mcq", "source": "أسئلة المقرر (ص ٧٧)", "q": "كم معبداً تقريباً قام أغسطس بترميمها خلال برنامجه لإحياء الدين الروماني القديم؟", "options": ["١٣ معبداً", "٤٠ معبداً", "٨٢ معبداً", "١٥٠ معبداً"], "answer": 2, "exp": "بنى أغسطس أكثر من ١٣ معبداً، ورمّم حوالي ٨٢ معبداً وأماكن مقدسة."}, {"id": "u9_q8", "type": "mcq", "source": "أسئلة المقرر (ص ٧٥)", "q": "ما المدينة التي أسسها أغسطس قرب منطقة الرمل كرهاً للإسكندرية وتخليداً لانتصاره؟", "options": ["بطلمية", "نيكوبوليس (مدينة النصر)", "كانوب", "أرسينوي"], "answer": 1, "exp": "أسس نيكوبوليس قرب منطقة الرمل، ومنع كبار الرومان من دخول مصر دون إذن."}, {"id": "u9_q9", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٥٩)", "q": "اقترض الملك بطلميوس الثاني عشر (الزمار) أموالاً ضخمة من شخص روماني يدعى:", "options": ["أبيون", "رابيريوس", "فيلون", "ساويرس"], "answer": 1, "exp": "رابيريوس بوستوموس هو المصرفي الروماني الذي أقرض بطلميوس الزمار أموالاً ضخمة ليعود لعرشه."}, {"id": "u9_q10", "type": "mcq", "source": "أسئلة المقرر (ص ٨٢)", "q": "كم لغة كانت الملكة كليوباترا السابعة تتقنها حسب ما ورد في الكتاب؟", "options": ["لغتان فقط", "٤ لغات", "٧ لغات", "١٢ لغة"], "answer": 2, "exp": "أورد الكتاب ص ٨٢ أنها عرفت سبع لغات ومكّنتها من الاندماج والتأثير المباشر."}, {"id": "u9_q11", "type": "mcq", "source": "أسئلة المقرر (ص ٦١)", "q": "في أي عام ومكان تم اغتيال يوليوس قيصر أثناء وجود كليوباترا في روما؟", "options": ["١٥ مارس ٤٤ ق.م في مجلس الشيوخ", "٢ سبتمبر ٣١ ق.م في أكتيوم", "١٦ يناير ٢٧ ق.م في البلاتين", "٤٨ ق.م في الإسكندرية"], "answer": 0, "exp": "اغتيل على يد بروتوس وكاسيوس في مجلس الشيوخ يوم ١٥ مارس ٤٤ ق.م."}, {"id": "u9_q12", "type": "tf", "source": "أسئلة المقرر (ص ٦٩)", "q": "أخذت زوجة الإمبراطور أغسطس (ليفيا) لقب أوغسطا (Augusta).", "answer": true, "exp": "صحيح. ص ٦٩."}, {"id": "u9_q13", "type": "mcq", "source": "أسئلة المقرر (ص ٧٥)", "q": "في أي عام أصدر السناتو قراراً بتحريم عبادة الآلهة المصرية داخل العاصمة روما؟", "options": ["٣٦ ق.م", "٣٠ ق.م", "٢٨ ق.م", "١٤ م"], "answer": 2, "exp": "عام ٢٨ ق.م داخل روما، وتبعه عام ١٩ ق.م بطرد أشياعها من إيطاليا كلها إن لم يرتدوا عنها."}]}, {"id": "u12", "part": "الباب الثالث: الفصل الثالث — سقوط الدولة البطلمية ودخول الرومان مصر", "number": "١٠", "title": "مصر بين روما والحياة الاجتماعية حتى ص ١٣٨", "pages": "ص ١٢٩ – ١٣٨", "readTime": "١٠ دقائق", "summary": "علاقة مصر بروما، الإدارة الرومانية والجيش والقضاء والتعداد، دخول المسيحية، والزواج وعقود الإعاشة حتى صفحة ١٣٨.", "blocks": [{"type": "heading", "text": "أولاً: مراحل تطور علاقة مصر البطلمية بروما (ص ١٢٩ – ١٣١)"}, {"type": "list", "ordered": true, "items": ["<strong>المرحلة الأولى (توازن القوى / الند بالند):</strong> عاصرت فترة ازدهار مصر البطلمية منذ بطلميوس الثاني حتى عام <strong>٢٠٤ ق.م</strong> (نهاية بطلميوس الرابع) أو بدقة أدق حتى <strong>معركة رفح ٢١٧ ق.م</strong>.", "<strong>المرحلة الثانية (التدخل والوصاية الرومانية):</strong> منذ مطلع عام <strong>٢٠٠ ق.م</strong> بعد انتشار شائعة التحالف العسكري بين فيليب الخامس المقدوني وأنطيوخوس الثالث لتقاسم أملاك مصر وقبرص وقوريني وجزر الكيكلادس وأيونيا.", "<strong>المرحلة الثالثة (السقوط والاحتلال ٣٠ ق.م):</strong> غزو أوكتافيوس وضم مصر كولاية رومانية من طراز فريد تتبع <strong>الإمبراطور شخصياً</strong>."]}, {"type": "heading", "text": "ثانياً: الإدارة الرومانية والجيش والقضاء والتعداد (ص ١٣٢ – ١٣٤)"}, {"type": "callout", "variant": "gold", "title": "تقييم المؤرخ هـ. آيدرس بل للإدارة الرومانية", "text": "«إن تاريخ مصر الرومانية قصة محزنة من قصص الاستغلال الذي يدل على قصر النظر، وينتهي حتماً بالانهيار الاقتصادي والاجتماعي»."}, {"type": "list", "items": ["<strong>سياج أغسطس الحديدي:</strong> حرّم على أي عضو من <strong>السناتو</strong> أو طبقة <strong>الفرسان</strong> دخول مصر دون إذن سابق منه، وحرّم على الحاكم الروماني <strong>الركوب في النيل وقت الفيضان</strong> حتى لا يتشبه بالفراعنة فينافسه في التأليه!", "<strong>الجيش الروماني:</strong> أبقى أغسطس في مصر <strong>ثلاث فرق رومانية</strong> (إضافة للقوات المساعدة)، ثم سُحبت إحداها لاحقاً.", "<strong>القضاء:</strong> إنشاء <strong>مجلس القضاء الأعلى</strong> ينعقد <strong>٣ مرات سنوياً في ٣ أماكن عند رؤوس الدلتا</strong>، وتفويض موظفين محليين في الأقاليم، ومراجعة تقارير وحسابات الموظفين، وعلى رأسه القاضي من طبقة الفرسان.", "<strong>نظام القيد والتعداد السكاني:</strong> أول من أدخله هم البطالمة، وتنظيمه دورياً <strong>كل أربعة عشر عاماً (١٤ عاماً)</strong> لإحصاء كل فرد وممتلكاته (عقارات، حيوانات، أراضٍ، عبيد، تعليم، مواليد ووفيات)."]}, {"type": "heading", "text": "ثالثاً: دخول المسيحية والاضطهاد الروماني (ص ١٣٥)"}, {"type": "paragraph", "text": "دخلت المسيحية مصر على يد <strong>القديس مرقس</strong>. ورفض المسيحيون المشاركة في العبادات الوثنية وتقديس صور الأباطرة، فاعتبرتهم السلطات عنصراً خطراً وجماعة سرية. واستغل الإمبراطور <strong>جاليريوس</strong> مرض <strong>دقلديانوس</strong> فأصدر قرار إعدام المسيحيين، وبدأت الكنيسة القبطية والحبشة تؤرخ تقويمها (تقويم الشهداء) ببداية عهد دقلديانوس عام <strong>٢٨٤ م</strong>، ثم أُصيب جاليريوس بمرض عضال فاضطر لوقف الاضطهاد وطلب صلاتهم!"}, {"type": "heading", "text": "رابعاً: الحياة الاجتماعية — الزواج وزواج الإخوة (ص ١٣٦ – ١٣٨)"}, {"type": "list", "items": ["<strong>نوعا الزواج:</strong> عرف القانون المصري واليوناني نوعين: (١) <strong>الزواج الكامل الموثق</strong> (عقود المعاشرة عند اليونان)، (٢) <strong>زواج المتعة غير الموثق</strong> (عقود الاتفاق عند اليونان / <strong>عقود الإعاشة</strong> ديموطيقياً ويونانياً).", "<strong>عقود الإعاشة:</strong> تعطي الزوجة مالاً للزوج لتحمّل نفقات المعيشة، وفي المصرية يرهن الزوج <strong>كامل ملكيته الحاضرة والمستقبلية</strong> بينما في اليونانية يرهن <strong>جزءاً منها فقط</strong>. وفي حالة الطلاق إذا كان الزوج مسؤولاً تُعاد للزوجة المهر ومتعلقاتها مع <strong>غرامة تساوي نصف قيمة المهر</strong>.", "<strong>زواج الإخوة (إحصاءات التعداد):</strong> كان محرماً عند الرومان، لكن كشوف التعداد سجلت <strong>٢٣٪</strong> من الزيجات في القرن ١ م، وارتفعت إلى <strong>٣٧٪</strong> في القرن ٢ م، ومن بين <strong>١٢٠ عقداً</strong> وُجد ٢٠ عقداً (<strong>١٩,٦٪</strong>) بين إخوة أشقاء و٤ عقود (<strong>٣,٩٪</strong>) بين غير أشقاء، وذلك للحفاظ على الميراث وترشيد النفقات ونقاء الدماء، ثم اختفى في القرن ٣ م."]}], "quiz": [{"id": "u12_q1", "type": "tf", "source": "امتحان يناير ٢٠٢٢ (س ١٢)", "q": "كان الإبستراتيجوس هو الحاكم الفعلي للإقليم في العصر البطلمي.", "answer": false, "exp": "خطأ! الإستراتيجوس هو الحاكم الفعلي للإقليم (النوم)، أما الإبيستراتيجوس فكان فوقه يحكم قطاعاً أكبر (مثل الصعيد أو الدلتا)."}, {"id": "u12_q2", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٣٨)", "q": "كان الإثنارخوس هو المسؤول عن الشؤون الإدارية والقضائية للجالية ........... في مصر في العصر البطلمي.", "options": ["السورية", "اليهودية", "اليونانية", "الفارسية"], "answer": 1, "exp": "الإثنارخوس (زعيم الأمة) كان مسؤولاً عن شؤون الجالية اليهودية في الإسكندرية."}, {"id": "u12_q3", "type": "mcq", "source": "امتحان يناير ٢٠٢٢ (س ٤٦)", "q": "كان لكل مدينة من المدن اليونانية في مصر في العصر البطلمي موظف مختص بالشؤون ........... يُعرف باسم الإكسجيتيس.", "options": ["المالية", "التعليمية", "الرياضية", "الدينية"], "answer": 3, "exp": "وفق صياغة امتحان يناير ٢٠٢٢: الإكسجيتيس مختص بالشؤون الدينية (مع بعض المهام المدنية في الإسكندرية)."}, {"id": "u12_q4", "type": "mcq", "source": "أسئلة المقرر (ص ١٣٤)", "q": "كم سنة كانت الدورة المنتظمة لنظام القيد والتعداد السكاني الذي أدخله البطالمة واستمر رومانياً؟", "options": ["كل ٥ سنوات", "كل ١٠ سنوات", "كل ١٤ عاماً", "كل ٢٠ عاماً"], "answer": 2, "exp": "التعداد الدوري كان يتم كل ١٤ عاماً، شملت الإقرارات كل أفراد الأسرة وممتلكاتهم."}, {"id": "u12_q5", "type": "mcq", "source": "أسئلة المقرر (ص ١٣٨)", "q": "ارتفعت نسبة زواج الإخوة في كشوف التعداد السكاني بمصر في القرن الثاني الميلادي إلى نحو:", "options": ["١٠٪", "١٩,٦٪", "٢٣٪", "٣٧٪"], "answer": 3, "exp": "بلغت ٢٣٪ في القرن الأول الميلادي، وارتفعت إلى ٣٧٪ في القرن الثاني الميلادي، ثم اختفت بالقرن الثالث."}, {"id": "u12_q7", "type": "tf", "source": "أسئلة المقرر (ص ١٣٧)", "q": "في عقود الإعاشة اليونانية كان الزوج يرهن كامل ملكيته الحاضرة والمستقبلية للزوجة مثل العقود المصرية.", "answer": false, "exp": "خطأ. في المصرية يرهن كامل ملكيته، أما في اليونانية فيرهن جزءاً منها فقط."}, {"id": "u12_q8", "type": "mcq", "source": "أسئلة المقرر (ص ١٣٥)", "q": "من أي عام يبدأ تقويم الشهداء في الكنيسة القبطية (بداية عهد دقلديانوس)؟", "options": ["١١٨ ق.م", "٣٠ ق.م", "٢٨٤ م", "٣٩١ م"], "answer": 2, "exp": "تؤرخ الكنيسة القبطية والحبشة تقويمهما ببداية عصر دقلديانوس عام ٢٨٤ م."}, {"id": "u12_q10", "type": "mcq", "source": "أسئلة المقرر (ص ١٣٣)", "q": "كم مرة كان مجلس القضاء الأعلى الروماني ينعقد سنوياً عند رؤوس دلتا النيل؟", "options": ["مرة واحدة", "مرتان", "٣ مرات", "١٢ مرة"], "answer": 2, "exp": "ينعقد ٣ مرات في العام في ٣ أماكن عند رؤوس الدلتا."}, {"id": "u12_q11", "type": "mcq", "source": "أسئلة المقرر (ص ١٣٢)", "q": "لماذا حرّم أغسطس على الحاكم الروماني لمصر ركوب النيل وقت الفيضان؟", "options": ["خوفاً من الغرق", "حتى لا يتشبه بالفراعنة فينافس الإمبراطور في التأليه", "بسبب الثورات النوبية", "لمنع التجارة"], "answer": 1, "exp": "حتى لا يتشبه بفراعنة مصر وما يتبعه من إجلال وتأليه (ص ١٣٢–١٣٣)."}, {"id": "u12_q12", "type": "mcq", "source": "أسئلة المقرر (ص ١٣٨)", "q": "إذا كان الزوج هو المسؤول عن الطلاق في عقود الزواج المصرية الرومانية، كم يدفع غرامة فوق المهر ومتعلقات الزوجة؟", "options": ["ربع قيمة المهر", "نصف قيمة المهر", "ضعف قيمة المهر", "١٠٠ دراخمة ثابتة"], "answer": 1, "exp": "مبلغاً إضافياً يساوي نصف قيمة المهر (ص ١٣٨)."}]}], "extraExam": [], "timeline": [{"year": "٦٦٤ ق.م", "era": "مقدمات", "title": "أبسماتيك الأول والأسرة ٢٦", "desc": "تأسيس الأسرة السادسة والعشرين ونمو العلاقات المصرية اليونانية وبناء معسكر تل دفنة."}, {"year": "٥٢٥ ق.م", "era": "مقدمات", "title": "الاحتلال الفارسي الأول لمصر", "desc": "تعاظم الحاجة لتنسيق مصري يوناني ضد العدو الفارسي المشترك."}, {"year": "٤٩٠ / ٤٨٠ ق.م", "era": "مقدمات", "title": "الحروب الفارسية اليونانية", "desc": "هزيمة الفرس أمام اليونانيين ومساعدة اليونان لثورات مصر عامي ٤٨٥ و٤٦٥ ق.م."}, {"year": "٤٢٧ – ٤٠٤ ق.م", "era": "مقدمات", "title": "الحروب البلوبونيزية", "desc": "تحوّل القمح المصري إلى سلعة استراتيجية بين أثينا وأسبرطة."}, {"year": "٣٣٤ ق.م", "era": "الإسكندر", "title": "عبور الدردنيل وجرانيكوس وميليتوس", "desc": "عبور الإسكندر عبر طروادة والانتصار عند نهر جرانيكوس والاستيلاء على سارديس وميليتوس."}, {"year": "٣٣٣ ق.م", "era": "الإسكندر", "title": "معركة إسوس", "desc": "انتصار الإسكندر واتجاهه جنوباً للاستيلاء على فينيقيا (صيدا وصور) ومصر."}, {"year": "٣٣٢ ق.م", "era": "الإسكندر", "title": "فتح مصر وتأسيس الإسكندرية", "desc": "بداية العصر الهللينستي؛ زيارة منف وبتاح، تأسيس الإسكندرية (راقودة/فاروس)، رحلة سيوة، وتعيين كليومينيس."}, {"year": "٣٣١ ق.م", "era": "الإسكندر", "title": "معركة جوجاميلا", "desc": "سقوط الإمبراطورية الفارسية بيد الإسكندر الأكبر."}, {"year": "٣٢٣ ق.م", "era": "البطالمة الأوائل", "title": "وفاة الإسكندر وولاية بطلميوس الأول", "desc": "بداية حكم بطلميوس الأول والياً على مصر (٣٢٣–٣٠٥/٣٠٤ ق.م) ثم تخلصه من كليومينيس."}, {"year": "٣١٩ – ٣١٨ ق.م", "era": "البطالمة الأوائل", "title": "ضم جوف سوريا", "desc": "ضم بطلميوس الأول لجوف سوريا واندلاع شرارة التنافس مع السيليوكيين."}, {"year": "٣١٢ ق.م", "era": "البطالمة الأوائل", "title": "معركة غزة", "desc": "هزيمة ديمتريوس واستيعاب ٨٠٠٠ مرتزق يوناني في مصر."}, {"year": "٣٠٥/٣٠٤ ق.م", "era": "البطالمة الأوائل", "title": "إعلان الملكية البطلمية", "desc": "بطلميوس الأول ملكاً إلهاً ابن إله (حتى ٢٨٣/٢٨٢ ق.م) وإيجاد عبادة سيرابيس."}, {"year": "٢٨٥ – ٢٤٦ ق.م", "era": "البطالمة الأوائل", "title": "عهد بطلميوس الثاني فيلادلفوس", "desc": "غالبية البرديات، تأسيس عبادة أرسينوي (٢٧٢/٢٧١ ق.م)، زواج برنيكي من أنطيوخوس الثاني (٢٥٥ ق.م)."}, {"year": "٢٤٦ – ٢٢١ ق.م", "era": "البطالمة الأوائل", "title": "عهد بطلميوس الثالث يورجتيس الأول", "desc": "الحرب السورية الثالثة (ثأراً لبرنيكي)، بداية التذمر المبكر، إضافة يوم سادس للنسئ، وقرار كانوب (٢٣٧ ق.م)."}, {"year": "٢١٧ ق.م", "era": "الثورات والضعف", "title": "معركة رفح", "desc": "انتصار بطلميوس الرابع بمشاركة الفلاحين المصريين على أنتيوخوس الثالث السيليوكي وبعث الروح القومية."}, {"year": "٢٠٧/٢٠٦ – ١٨٦ ق.م", "era": "الثورات والضعف", "title": "المرحلة الثانية للثورات (طيبة)", "desc": "استقلال الصعيد بقيادة أرماخيس وأنخماخيس وتوقف العمل في معبد حورس بإدفو."}, {"year": "٢٠٠ ق.م", "era": "الثورات والضعف", "title": "معركة بانيون وبداية التدخل الروماني", "desc": "هزيمة البطالمة أمام أنتيوخوس الثالث وبدء الوصاية الرومانية وسياسة المهادنة البطلمية."}, {"year": "١٩٦ ق.م", "era": "الثورات والضعف", "title": "مرسوم ممفيس (العفو العام)", "desc": "أصدره بطلميوس الخامس إبيفانيس؛ الفارق بينه وبين كانوب (٢٣٧ ق.م) نحو ٤١ عاماً."}, {"year": "١٦٥/١٦٤ ق.م", "era": "الثورات والضعف", "title": "ثورة ديونيسيوس بيتوسيرابيس", "desc": "عقب غزوتي أنتيوخوس الرابع (١٦٩–١٦٨ ق.م) والتحصن في بانوبوليس (أخميم)."}, {"year": "١١٨ ق.م", "era": "الثورات والضعف", "title": "قرار العفو في عهد يوارجتيس الثاني", "desc": "أصدره بطلميوس الثامن ومنع سكان بانوبوليس من مزاياه."}, {"year": "٥١ – ٣٠ ق.م", "era": "روما والسقوط", "title": "كليوباترا السابعة", "desc": "أحداث فارسالوس (٤٨ ق.م)، حريق مكتبة الإسكندرية (٤٨ ق.م)، اغتيال قيصر (١٥ مارس ٤٤ ق.م)."}, {"year": "٢ سبتمبر ٣١ ق.م", "era": "روما والسقوط", "title": "معركة أكتيوم", "desc": "انتصار أوكتافيوس على أنطونيوس وكليوباترا ثم دخول مصر ٣٠ ق.م (عملة Aegypto Capta)."}, {"year": "٢٧ ق.م – ١٤ م", "era": "روما والسقوط", "title": "عصر أغسطس والنظام الرئاسي", "desc": "لقب أغسطس (١٦ يناير ٢٧ ق.م)، تحريم الآلهة المصرية (٢٨ و١٩ ق.م)، ترميم ٨٢ معبداً، والوفاة في نولا (١٤ م)."}], "sources": {"primary_textbook": "د. شروق السيد شعبان السيد: تاريخ مصر في عصر البطالمة، كلية الآداب – قسم التاريخ، جامعة حلوان، جهاز نشر وتوزيع الكتاب الجامعي.", "past_exams": ["امتحان مادة تاريخ مصر في عصر البطالمة — الفرقة الثالثة، كلية الآداب، جامعة حلوان، أستاذ المادة: د. حسين رزق، تاريخ ١٦ يناير ٢٠٢٢ (نموذج ب — ٣٥ سؤال صح وخطأ + ٢٥ سؤال اختيار من متعدد).", "امتحان مادة تاريخ مصر في عصر البطالمة — د. حسين رزق، تاريخ ٢٥ ديسمبر ٢٠١٤ (أسئلة مقالية + ٦ عبارات صحح الخطأ).", "امتحان مادة تاريخ مصر في عصر البطالمة — د. حسين رزق، دور يناير ٢٠١٣ ويناير ٢٠١٣/٢٠١٤ و٢٦ ديسمبر ٢٠١٦ (أسئلة مقالية مسترشد بها في تحليل المحاور).", "امتحان مادة تاريخ مصر في عصر البطالمة — Prof. Dr. M. ElSaadani، الدور الأول يناير ٢٠١٠ م."], "foreign_sources": ["Appian: Roman History, Loeb Classical Library, 1972.", "Apuleius: The Golden Ass (Metamorphoses), Loeb Classical Library, 1921.", "Cicero: De Republica, De Legibus, Tusculan Disputations, De Natura Deorum, Loeb Classical Library.", "Dio Cassius: Roman History, Loeb Classical Library, 1914.", "Dionysius of Halicarnassus: The Roman Antiquities, Loeb Classical Library, 1960.", "Herodotus: Histories, Book V, Loeb Classical Library.", "Livy: History of Rome, Loeb Classical Library, 1967.", "Ovid: Fasti & Metamorphoses, Loeb Classical Library.", "Plutarch: Plutarch's Lives, Loeb Classical Library.", "Strabo: The Geography of Strabo, Vol. VIII, Loeb Classical Library, 1967.", "Suetonius: The Lives of Caesars, Vol. II, Loeb Classical Library, 1959.", "Tacitus: The Histories, Loeb Classical Library, 1914.", "Tarn, W. W.: Hellenistic Civilization, Edward Arnold, London, 1927."], "arabic_refs": ["إبراهيم نصحي: مصر في عصر البطالمة (الجزء الثاني)، مكتبة الأنجلو المصرية، القاهرة، ١٩٧٦.", "مصطفى العبادي: مصر من الإسكندر الأكبر إلى الفتح العربي، مكتبة الأنجلو المصرية، القاهرة، ١٩٩٢.", "مصطفى العبادي: الإمبراطورية الرومانية (النظام الإمبراطوري ومصر الرومانية)، دار المعرفة الجامعية، الإسكندرية، ١٩٩٩.", "محمود إبراهيم السعدني: تاريخ مصر في عصر البطالمة، القاهرة، ٢٠٠٨.", "محمود إبراهيم السعدني: نصوص تاريخية بلغة أوربية (كلية الآداب – جامعة حلوان)، ٢٠٠٨.", "هـ. أيدرس بل: مصر من الإسكندر الأكبر حتى الفتح العربي، ترجمة عبد اللطيف أحمد علي، دار النهضة العربية، ١٩٧٣.", "ول ديورانت: قصة الحضارة (قيصر والمسيح)، ترجمة محمد بدران، دار الجيل.", "و. و. تارن: الحضارة الهللينستية، ترجمة عبد العزيز توفيق جاويد، المركز القومي للترجمة، ٢٠١٥.", "عبد اللطيف أحمد علي: مصر والإمبراطورية الرومانية في ضوء الأوراق البردية، دار النهضة العربية، ١٩٦٥.", "الحسين أحمد عبد الله: مصر في عصر الرومان، دار عين للدراسات والبحوث، الجيزة، ٢٠٠٧.", "خزعل الماجدي: المعتقدات الرومانية، دار الشروق، عمّان، ٢٠٠٦.", "سيد أحمد علي الناصري: تاريخ وحضارة الرومان، دار النهضة العربية، القاهرة.", "أحمد غانم حافظ: الإمبراطورية الرومانية من النشأة إلى الانهيار، دار المعرفة الجامعية، ٢٠١٦ و٢٠١٩.", "أ. م. فورستر: الإسكندرية تاريخ ودليل، ترجمة حسن بيومي، المجلس الأعلى للثقافة، ٢٠٠٠.", "ميرسيا إلياد: تاريخ المعتقدات والأفكار الدينية، ترجمة عبد الهادي عباس، دار دمشق، ١٩٨٧.", "زبيدة محمد عطا: قبطي في عصر مسيحي، الهيئة المصرية العامة للكتاب، ٢٠١٣."]}, "meta": {"totalQuestions": 170, "tfCount": 70, "mcqCount": 100, "unitCount": 13, "jan22Count": 60}};
+
+const STATE = {
+  view: 'home',
+  unitId: null,
+  search: '',
+  qFilter: 'all',
+  answers: {},
+  checked: {},
+  completedUnits: {}
+};
+
+try {
+  const saved = JSON.parse(localStorage.getItem('ptolemaic_study_v2') || '{}');
+  if (saved.answers) STATE.answers = saved.answers;
+  if (saved.checked) STATE.checked = saved.checked;
+  if (saved.completedUnits) STATE.completedUnits = saved.completedUnits;
+} catch (e) {}
+
+function saveState() {
+  try {
+    localStorage.setItem('ptolemaic_study_v2', JSON.stringify({
+      answers: STATE.answers,
+      checked: STATE.checked,
+      completedUnits: STATE.completedUnits
+    }));
+  } catch (e) {}
+}
+
+function escapeHtml(s) {
+  return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function renderBlock(b) {
+  if (b.type === 'heading') return `<h3 class="content-h">${escapeHtml(b.text)}</h3>`;
+  if (b.type === 'paragraph') return `<p>${b.text}</p>`;
+  if (b.type === 'quote') return `<blockquote class="quote-block">${b.text}</blockquote>`;
+  if (b.type === 'callout') {
+    const v = b.variant || 'gold';
+    return `<div class="callout ${v}"><div class="callout-title">${escapeHtml(b.title || '')}</div><div>${b.text}</div></div>`;
+  }
+  if (b.type === 'list') {
+    const tag = b.ordered ? 'ol' : 'ul';
+    const lis = (b.items || []).map(it => `<li>${it}</li>`).join('');
+    return `<${tag}>${lis}</${tag}>`;
+  }
+  if (b.type === 'table') {
+    const ths = (b.headers || []).map(h => `<th>${h}</th>`).join('');
+    const trs = (b.rows || []).map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
+    return `<div class="table-wrap">${b.caption ? `<div class="table-caption">${escapeHtml(b.caption)}</div>` : ''}<table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`;
+  }
+  return '';
+}
+
+function getAllQuizItems() {
+  const items = [];
+  APP_DATA.units.forEach(u => {
+    (u.quiz || []).forEach(q => items.push({ ...q, unitId: u.id, unitTitle: u.title, unitNumber: u.number }));
+  });
+  return items;
+}
+
+function computeStats() {
+  const all = getAllQuizItems();
+  let correct = 0, checkedCount = 0;
+  all.forEach(q => {
+    if (STATE.checked[q.id]) {
+      checkedCount++;
+      const ans = STATE.answers[q.id];
+      if (q.type === 'tf' ? ans === q.answer : ans === q.answer) correct++;
+    }
+  });
+  const doneUnits = Object.keys(STATE.completedUnits).filter(k => STATE.completedUnits[k]).length;
+  const pct = APP_DATA.units.length ? Math.round((doneUnits / APP_DATA.units.length) * 100) : 0;
+  return { totalQ: all.length, correct, checkedCount, doneUnits, pct };
+}
+
+function updateTopbarStats() {
+  const s = computeStats();
+  document.getElementById('pillProgress').textContent = `${s.pct}٪ إنجاز`;
+  document.getElementById('pillScore').textContent = `${s.correct} / ${s.totalQ} صح`;
+  document.getElementById('topProgress').style.width = `${s.pct}%`;
+}
+
+function renderSidebar() {
+  const nav = document.getElementById('sidebarNav');
+  const q = STATE.search.trim().toLowerCase();
+  let html = `
+    <div class="nav-group-label">التنقل السريع</div>
+    <button class="nav-item ${STATE.view === 'home' ? 'active' : ''}" data-nav="home">
+      <span class="nav-num">🏠</span>
+      <div><div>الرئيسية والفهرس</div><div class="nav-meta">نظرة عامة على الشرح والأسئلة</div></div>
+    </button>
+    <button class="nav-item ${STATE.view === 'timeline' ? 'active' : ''}" data-nav="timeline">
+      <span class="nav-num">⏳</span>
+      <div><div>الخط الزمني التفاعلي</div><div class="nav-meta">تسلسل الأحداث والتواريخ</div></div>
+    </button>
+    <button class="nav-item ${STATE.view === 'sources' ? 'active' : ''}" data-nav="sources">
+      <span class="nav-num">📚</span>
+      <div><div>المصادر والمراجع</div><div class="nav-meta">الكتاب الجامعي والمراجع</div></div>
+    </button>
+    <div class="nav-group-label">الوحدات (الشرح + الأسئلة)</div>
+  `;
+
+  APP_DATA.units.forEach(u => {
+    const hay = `${u.number} ${u.title} ${u.summary} ${u.pages}`.toLowerCase();
+    if (q && !hay.includes(q)) return;
+    const isActive = STATE.view === 'unit' && STATE.unitId === u.id;
+    const isDone = !!STATE.completedUnits[u.id];
+    const uQuiz = u.quiz || [];
+    const uCorrect = uQuiz.filter(item => STATE.checked[item.id] && STATE.answers[item.id] === item.answer).length;
+    html += `
+      <button class="nav-item ${isActive ? 'active' : ''} ${isDone ? 'done' : ''}" data-nav="unit" data-unit="${u.id}">
+        <span class="nav-num">${isDone ? '✓' : escapeHtml(u.number)}</span>
+        <div>
+          <div>${escapeHtml(u.title)}</div>
+          <div class="nav-meta"><span>${escapeHtml(u.pages)}</span>${uQuiz.length ? `<span class="nav-score-badge">• ${uCorrect}/${uQuiz.length}</span>` : ''}</div>
+        </div>
+      </button>
+    `;
+  });
+
+  nav.innerHTML = html;
+  nav.querySelectorAll('.nav-item').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const navType = btn.dataset.nav;
+      if (navType === 'unit') openUnit(btn.dataset.unit);
+      else { STATE.view = navType; STATE.unitId = null; renderAll(); }
+      closeSidebar();
+    });
+  });
+}
+
+function populateJumpSelect() {
+  const sel = document.getElementById('jumpSelect');
+  sel.innerHTML = '<option value="">انتقل لأي جزئية...</option>' +
+    APP_DATA.units.map(u => `<option value="${u.id}">${u.number} — ${escapeHtml(u.title)}</option>`).join('');
+  sel.value = STATE.view === 'unit' ? (STATE.unitId || '') : '';
+}
+
+function renderQuestionCard(item, idx) {
+  const isChecked = !!STATE.checked[item.id];
+  const userAns = STATE.answers[item.id];
+  const isCorrect = isChecked && userAns === item.answer;
+  const cardCls = isChecked ? (isCorrect ? 'correct' : 'wrong') : '';
+  const typeLabel = item.type === 'tf' ? 'صح وخطأ' : 'اختيار من متعدد';
+
+  let optionsHtml = '';
+  if (item.type === 'tf') {
+    const opts = [
+      { val: true, key: 'ص', label: 'صح' },
+      { val: false, key: 'خ', label: 'خطأ' }
+    ];
+    optionsHtml = `<div class="options-grid tf-grid">` + opts.map(o => {
+      let cls = 'opt-btn';
+      if (userAns === o.val) cls += ' selected';
+      if (isChecked) {
+        if (o.val === item.answer) cls += ' is-correct';
+        else if (userAns === o.val && o.val !== item.answer) cls += ' is-wrong';
+      }
+      return `<button class="${cls}" data-qid="${item.id}" data-val="${o.val}" ${isChecked ? 'disabled' : ''}><span class="opt-key">${o.key}</span><span>${o.label}</span></button>`;
+    }).join('') + `</div>`;
+  } else {
+    const keys = ['أ', 'ب', 'ج', 'د'];
+    optionsHtml = `<div class="options-grid">` + (item.options || []).map((opt, i) => {
+      let cls = 'opt-btn';
+      if (userAns === i) cls += ' selected';
+      if (isChecked) {
+        if (i === item.answer) cls += ' is-correct';
+        else if (userAns === i && i !== item.answer) cls += ' is-wrong';
+      }
+      return `<button class="${cls}" data-qid="${item.id}" data-val="${i}" ${isChecked ? 'disabled' : ''}><span class="opt-key">${keys[i] || i+1}</span><span>${escapeHtml(opt)}</span></button>`;
+    }).join('') + `</div>`;
+  }
+
+  const expHtml = isChecked
+    ? `<div class="q-exp"><strong class="${isCorrect ? 'verdict-ok' : 'verdict-err'}">${isCorrect ? '✓ إجابة صحيحة' : '✕ إجابة غير صحيحة'}:</strong> ${escapeHtml(item.exp || '')}</div>`
+    : '';
+
+  return `
+    <div class="q-card ${cardCls}">
+      <div class="q-top">
+        <span class="badge">${typeLabel} • سؤال ${idx + 1}</span>
+        <span class="badge teal">${escapeHtml(item.source || 'تدريب')}</span>
+      </div>
+      <div class="q-text">${escapeHtml(item.q)}</div>
+      ${optionsHtml}
+      <div class="q-actions">
+        <button class="btn btn-sm btn-primary check-q-btn" data-qid="${item.id}">${isChecked ? 'تم التحقق' : 'تحقق من الإجابة'}</button>
+        ${isChecked ? `<button class="btn btn-sm btn-ghost retry-q-btn" data-qid="${item.id}">إعادة المحاولة</button>` : ''}
+      </div>
+      ${expHtml}
+    </div>
+  `;
+}
+
+function renderHome() {
+  const s = computeStats();
+  const cards = APP_DATA.units.map(u => {
+    const done = !!STATE.completedUnits[u.id];
+    const qLen = (u.quiz || []).length;
+    return `
+      <div class="unit-card" data-open-unit="${u.id}">
+        <div class="unit-card-top">
+          <span class="badge">وحدة ${escapeHtml(u.number)}</span>
+          <span class="badge ${done ? 'ok' : 'teal'}">${done ? '✓ مكتملة' : escapeHtml(u.pages)}</span>
+        </div>
+        <h3>${escapeHtml(u.title)}</h3>
+        <p>${escapeHtml(u.summary)}</p>
+        <div class="unit-card-foot">
+          <span>⏱ ${escapeHtml(u.readTime)}</span>
+          <span>📝 ${qLen} سؤال (صح/خطأ واختياري)</span>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  return `
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">الشرح الكامل + بنك أسئلة الصح والخطأ والاختياري</div>
+          <h1>تاريخ مصر في عصر البطالمة</h1>
+          <p>منصة مذاكرة مدمجة تجمع بين الشرح التفصيلي المنظم لكل وحدة والأسئلة التفاعلية (صح وخطأ + اختيار من متعدد) مباشرة أسفل كل درس، بدون محاكاة الامتحان الموضوعي.</p>
+          <div class="hero-actions">
+            <button class="btn btn-gold" id="startFirstBtn">ابدأ المذاكرة من الوحدة الأولى</button>
+            <button class="btn btn-outline-light" id="goTimelineBtn">الخط الزمني التفاعلي</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="kpi-grid">
+      <div class="kpi-card"><div class="kpi-val">${APP_DATA.units.length}</div><div class="kpi-lbl">وحدات شرح وأسئلة</div></div>
+      <div class="kpi-card teal"><div class="kpi-val">${s.totalQ}</div><div class="kpi-lbl">سؤال صح/خطأ واختياري</div></div>
+      <div class="kpi-card ok"><div class="kpi-val">${s.correct}</div><div class="kpi-lbl">إجابات صحيحة</div></div>
+      <div class="kpi-card"><div class="kpi-val">${s.pct}٪</div><div class="kpi-lbl">نسبة إتمام الوحدات</div></div>
+    </div>
+
+    <div class="section-heading">
+      <h2>📖 فهرس الوحدات (شرح + أسئلة تفاعلية)</h2>
+    </div>
+    <div class="units-grid">${cards}</div>
+  `;
+}
+
+function renderUnit() {
+  const u = APP_DATA.units.find(x => x.id === STATE.unitId) || APP_DATA.units[0];
+  if (!u) return renderHome();
+  STATE.unitId = u.id;
+  const idx = APP_DATA.units.findIndex(x => x.id === u.id);
+  const prevU = idx > 0 ? APP_DATA.units[idx - 1] : null;
+  const nextU = idx < APP_DATA.units.length - 1 ? APP_DATA.units[idx + 1] : null;
+  const isDone = !!STATE.completedUnits[u.id];
+
+  const blocksHtml = (u.blocks || []).map(renderBlock).join('');
+  const allQ = u.quiz || [];
+  const filteredQ = allQ.filter(q => STATE.qFilter === 'all' ? true : q.type === STATE.qFilter);
+  const quizHtml = filteredQ.map((item, i) => renderQuestionCard(item, i)).join('');
+
+  return `
+    <article class="article-card">
+      <div class="article-meta-row">
+        <span class="badge">${escapeHtml(u.part)}</span>
+        <span class="badge teal">${escapeHtml(u.pages)}</span>
+        <span class="badge">⏱ ${escapeHtml(u.readTime)}</span>
+      </div>
+      <h1 class="article-title">${escapeHtml(u.number)} — ${escapeHtml(u.title)}</h1>
+      <p class="article-summary">${escapeHtml(u.summary)}</p>
+      <div class="skip-bar">
+        <a class="btn btn-sm btn-ghost" href="#quizPanel">الانتقال إلى أسئلة الوحدة (${allQ.length})</a>
+        <button class="btn btn-sm ${isDone ? 'btn-teal' : 'btn-ghost'}" id="toggleDoneBtn">${isDone ? '✓ تم تعليمها كمكتملة' : 'تعليم الوحدة كمكتملة'}</button>
+      </div>
+      <div class="article-body">${blocksHtml}</div>
+    </article>
+
+    <section class="quiz-panel" id="quizPanel">
+      <div class="quiz-header">
+        <h2>📝 أسئلة الوحدة (صح وخطأ + اختيار من متعدد)</h2>
+        <div class="seg-group">
+          <button class="seg-btn ${STATE.qFilter === 'all' ? 'active' : ''}" data-qfilter="all">الكل (${allQ.length})</button>
+          <button class="seg-btn ${STATE.qFilter === 'tf' ? 'active' : ''}" data-qfilter="tf">صح وخطأ (${allQ.filter(x => x.type === 'tf').length})</button>
+          <button class="seg-btn ${STATE.qFilter === 'mcq' ? 'active' : ''}" data-qfilter="mcq">اختياري (${allQ.filter(x => x.type === 'mcq').length})</button>
+        </div>
+      </div>
+      <div>${quizHtml || '<p>لا توجد أسئلة في هذا التصنيف.</p>'}</div>
+      <div class="quiz-batch-bar">
+        <button class="btn btn-sm btn-primary" id="checkUnitQuizBtn">تصحيح جميع أسئلة الوحدة</button>
+        <button class="btn btn-sm btn-ghost" id="resetUnitQuizBtn">إعادة ضبط أسئلة الوحدة</button>
+      </div>
+    </section>
+
+    <div class="unit-footer-nav">
+      ${prevU ? `<button class="btn btn-ghost" data-open-unit="${prevU.id}">← السابق: ${escapeHtml(prevU.title)}</button>` : '<span></span>'}
+      ${nextU ? `<button class="btn btn-primary" data-open-unit="${nextU.id}">التالي: ${escapeHtml(nextU.title)} →</button>` : '<span></span>'}
+    </div>
+  `;
+}
+
+function renderTimeline() {
+  const items = (APP_DATA.timeline || []).map(ev => `
+    <div class="tl-item">
+      <span class="tl-year">${escapeHtml(ev.year)}</span>
+      <h4>${escapeHtml(ev.title)}</h4>
+      <span class="badge teal" style="margin-right:8px;">${escapeHtml(ev.era)}</span>
+      <p>${escapeHtml(ev.desc)}</p>
+    </div>
+  `).join('');
+  return `<article class="article-card"><h1 class="article-title">⏳ الخط الزمني التفاعلي</h1><div class="timeline">${items}</div></article>`;
+}
+
+function renderSources() {
+  const s = APP_DATA.sources || {};
+  const list = arr => `<ul>${(arr || []).map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ul>`;
+  return `
+    <article class="article-card">
+      <h1 class="article-title">📚 المصادر والمراجع المعتمدة</h1>
+      <h3 class="content-h">الكتاب الجامعي المقرر</h3>
+      <p>${escapeHtml(s.primary_textbook || '')}</p>
+      <h3 class="content-h">نماذج الامتحانات السابقة</h3>
+      ${list(s.past_exams)}
+      <h3 class="content-h">المراجع العربية</h3>
+      ${list(s.arabic_refs)}
+      <h3 class="content-h">المصادر الأجنبية</h3>
+      ${list(s.foreign_sources)}
+    </article>
+  `;
+}
+
+function bindEvents() {
+  const main = document.getElementById('mainArea');
+  main.querySelectorAll('[data-open-unit]').forEach(el => {
+    el.addEventListener('click', () => openUnit(el.dataset.openUnit));
+  });
+  const startBtn = document.getElementById('startFirstBtn');
+  if (startBtn) startBtn.addEventListener('click', () => openUnit(APP_DATA.units[0].id));
+  const tlBtn = document.getElementById('goTimelineBtn');
+  if (tlBtn) tlBtn.addEventListener('click', () => { STATE.view = 'timeline'; renderAll(); });
+
+  const doneBtn = document.getElementById('toggleDoneBtn');
+  if (doneBtn && STATE.unitId) {
+    doneBtn.addEventListener('click', () => {
+      STATE.completedUnits[STATE.unitId] = !STATE.completedUnits[STATE.unitId];
+      saveState();
+      renderAll();
+    });
+  }
+
+  main.querySelectorAll('[data-qfilter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      STATE.qFilter = btn.dataset.qfilter;
+      renderAll();
+    });
+  });
+
+  main.querySelectorAll('.opt-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const qid = btn.dataset.qid;
+      const rawVal = btn.dataset.val;
+      const item = getAllQuizItems().find(x => x.id === qid);
+      if (!item || STATE.checked[qid]) return;
+      STATE.answers[qid] = item.type === 'tf' ? (rawVal === 'true') : Number(rawVal);
+      saveState();
+      renderAll();
+    });
+  });
+
+  main.querySelectorAll('.check-q-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const qid = btn.dataset.qid;
+      if (STATE.answers[qid] === undefined) return;
+      STATE.checked[qid] = true;
+      saveState();
+      renderAll();
+    });
+  });
+
+  main.querySelectorAll('.retry-q-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const qid = btn.dataset.qid;
+      delete STATE.checked[qid];
+      delete STATE.answers[qid];
+      saveState();
+      renderAll();
+    });
+  });
+
+  const checkAllBtn = document.getElementById('checkUnitQuizBtn');
+  if (checkAllBtn && STATE.unitId) {
+    checkAllBtn.addEventListener('click', () => {
+      const u = APP_DATA.units.find(x => x.id === STATE.unitId);
+      (u?.quiz || []).forEach(q => {
+        if (STATE.answers[q.id] !== undefined) STATE.checked[q.id] = true;
+      });
+      saveState();
+      renderAll();
+    });
+  }
+
+  const resetAllBtn = document.getElementById('resetUnitQuizBtn');
+  if (resetAllBtn && STATE.unitId) {
+    resetAllBtn.addEventListener('click', () => {
+      const u = APP_DATA.units.find(x => x.id === STATE.unitId);
+      (u?.quiz || []).forEach(q => {
+        delete STATE.checked[q.id];
+        delete STATE.answers[q.id];
+      });
+      saveState();
+      renderAll();
+    });
+  }
+}
+
+function openUnit(unitId) {
+  STATE.view = 'unit';
+  STATE.unitId = unitId;
+  STATE.qFilter = 'all';
+  renderAll();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderAll() {
+  updateTopbarStats();
+  renderSidebar();
+  populateJumpSelect();
+  const main = document.getElementById('mainArea');
+  if (STATE.view === 'unit') main.innerHTML = renderUnit();
+  else if (STATE.view === 'timeline') main.innerHTML = renderTimeline();
+  else if (STATE.view === 'sources') main.innerHTML = renderSources();
+  else main.innerHTML = renderHome();
+  bindEvents();
+}
+
+function closeSidebar() {
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('backdrop').classList.remove('open');
+}
+
+document.getElementById('menuToggle').addEventListener('click', () => {
+  document.getElementById('sidebar').classList.toggle('open');
+  document.getElementById('backdrop').classList.toggle('open');
+});
+document.getElementById('backdrop').addEventListener('click', closeSidebar);
+document.getElementById('brandHome').addEventListener('click', e => {
+  e.preventDefault();
+  STATE.view = 'home';
+  STATE.unitId = null;
+  renderAll();
+});
+document.getElementById('jumpSelect').addEventListener('change', e => {
+  if (e.target.value) openUnit(e.target.value);
+});
+document.getElementById('globalSearch').addEventListener('input', e => {
+  STATE.search = e.target.value;
+  renderSidebar();
+});
+const themeBtn = document.getElementById('themeBtn');
+themeBtn.addEventListener('click', () => {
+  const cur = document.documentElement.getAttribute('data-theme') || 'light';
+  const next = cur === 'light' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', next);
+  themeBtn.textContent = next === 'dark' ? '☀️' : '🌙';
+});
+
+renderAll();
+
+</script>
+</body>
+</html>
